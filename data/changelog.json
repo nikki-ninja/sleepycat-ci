@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-11-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Katachi Bed' Rs 18,999 ↑ Rs 24,649"
+  },
+  {
+    "date": "2026-11-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Ohayo Bed' Rs 14,999 ↑ Rs 18,699"
+  },
+  {
+    "date": "2026-11-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Katachi Bed with Storage' Rs 29,999 ↑ Rs 39,999"
+  },
+  {
+    "date": "2026-11-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Ohayo Bedside Table' Rs 6,499 ↑ Rs 6,999"
+  },
+  {
+    "date": "2026-11-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Ohayo Bed With Storage' Rs 29,999 ↑ Rs 33,999"
+  },
+  {
     "date": "2026-11-27",
     "brand": "sleepyhead",
     "type": "price",
@@ -2368,35 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Sofa Bae - 3+2+1 Seater Sofa Set (Fabric, Ember Orange)' Rs 38,159 ↑ Rs 44,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+2+1 Seater Sofa Set (Fabric, Ocean Blue)' Rs 38,159 ↑ Rs 44,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+2+1 Seater Sofa Set (Fabric, Pebble Brown)' Rs 38,159 ↑ Rs 44,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+2+1 Seater Sofa Set (Fabric, Stone Grey)' Rs 38,159 ↑ Rs 44,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+2+1 Seater Sofa Set (Fabric, Copper Brown)' Rs 38,159 ↑ Rs 44,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 2+1+1 Seater Sofa Set (Fabric, Ember Orange)' Rs 29,579 ↑ Rs 34,799"
   }
 ]
