@@ -1,5 +1,137 @@
 [
   {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "offer",
+    "text": "headline offer now 40% off"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Mattress' Rs 13,990 ↑ Rs 14,590"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Onyx Orthopedic Office Chair' Rs 10,999 ↑ Rs 11,499"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Mattress - Custom' Rs 15,890 ↑ Rs 16,490"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Pro Mattress' Rs 16,890 ↑ Rs 18,490"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Pro Mattress-Custom' Rs 17,890 ↑ Rs 19,590"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho SnowTec Cooling Technology' Rs 16,990 ↑ Rs 17,590"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho SnowTec Cooling Technology-Custom' Rs 17,990 ↑ Rs 18,690"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'The Sleep Company Luxe Motorised Recliner Sofa' Rs 29,990 ↑ Rs 32,499"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'AeroPlus Adjustable Desk' Rs 17,999 ↑ Rs 18,999"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Pro SnowTec Cooling Technology' Rs 19,890 ↑ Rs 21,490"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Pro SnowTec Cooling Technology - Custom' Rs 20,990 ↑ Rs 22,790"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Pro SnowTec Mattress - Custom' Rs 20,990 ↑ Rs 22,790"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Pro SnowTec Mattress' Rs 19,890 ↑ Rs 21,490"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Pro Mattress - Custom' Rs 17,890 ↑ Rs 19,590"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Pro Mattress' Rs 16,890 ↑ Rs 18,490"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'XGen Pro Gaming Chair' Rs 20,990 ↑ Rs 21,999"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Tranquo Massager Chair' Rs 21,999 ↑ Rs 22,999"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Stylux Ergonomic Office Chair' Rs 15,001 ↑ Rs 16,999"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Brooklyn Recliner Sofa' Rs 116,999 ↑ Rs 129,999"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Toronto Recliner Sofa' Rs 94,999 ↑ Rs 102,999"
+  },
+  {
+    "date": "2026-11-30",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Valencia Recliner Sofa' Rs 99,999 ↑ Rs 106,999"
+  },
+  {
     "date": "2026-11-29",
     "brand": "sleepycat",
     "type": "price",
@@ -2266,137 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Berry Blush Pink)' Rs 31,350 ↑ Rs 33,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Yawn Laxe Pincore Hybrid Latex Pillow Medium - White' Rs 1,349 ↑ Rs 1,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Ocean Blue)' Rs 8,579 ↑ Rs 10,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Ember Orange)' Rs 8,579 ↑ Rs 10,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Pebble Brown)' Rs 8,579 ↑ Rs 10,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Stone Grey)' Rs 8,579 ↑ Rs 10,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Copper Brown)' Rs 8,579 ↑ Rs 10,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Ocean Blue)' Rs 17,169 ↑ Rs 20,199"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Ember Orange)' Rs 17,169 ↑ Rs 20,199"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Pebble Brown)' Rs 17,169 ↑ Rs 20,199"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Stone Grey)' Rs 17,169 ↑ Rs 20,199"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Copper Brown)' Rs 17,169 ↑ Rs 20,199"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Ocean Blue)' Rs 12,409 ↑ Rs 14,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Ember Orange)' Rs 12,409 ↑ Rs 14,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Pebble Brown)' Rs 12,409 ↑ Rs 14,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Stone Grey)' Rs 12,409 ↑ Rs 14,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Copper Brown)' Rs 12,409 ↑ Rs 14,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+1+1 Seater Sofa Set (Fabric, Ember Orange)' Rs 34,339 ↑ Rs 40,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+1+1 Seater Sofa Set (Fabric, Ocean Blue)' Rs 34,339 ↑ Rs 40,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+1+1 Seater Sofa Set (Fabric, Pebble Brown)' Rs 34,339 ↑ Rs 40,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+1+1 Seater Sofa Set (Fabric, Stone Grey)' Rs 34,339 ↑ Rs 40,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+1+1 Seater Sofa Set (Fabric, Copper Brown)' Rs 34,339 ↑ Rs 40,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bae - 3+2+1 Seater Sofa Set (Fabric, Ember Orange)' Rs 38,159 ↑ Rs 44,899"
   }
 ]
