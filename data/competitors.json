@@ -1,15 +1,17 @@
 {
-  "generated": "2026-11-30T13:11:26.125443Z",
-  "date": "2026-11-30",
+  "generated": "2026-12-01T20:40:32.449158Z",
+  "date": "2026-12-01",
   "brands": {
     "tsc": {
       "platform": "shopify",
       "products": {
+        "Smart Ortho Hybrid Snowtec Mattress - Custom": 29690,
+        "Smart Ortho Hybrid Snowtec Mattress": 28290,
         "Luxe Motorised Recliner Sofa (PowerLift)": 49990,
         "Foot and Calf Massager": 32999,
         "Valencia Recliner Sofa": 106999,
         "Toronto Recliner Sofa": 102999,
-        "Grand Elite Mattress": 119000,
+        "Grand Elite Mattress": 132000,
         "Brooklyn Recliner Sofa": 129999,
         "Palm and Finger Massager": 7999,
         "SnowTec Quilted Flat Sheet": 5999,
@@ -91,7 +93,7 @@
         "Bamboo Mattress Protector": 2399
       },
       "on_sale": true,
-      "count": 84,
+      "count": 86,
       "offer": 40,
       "signals": {
         "quiz": true,
@@ -492,7 +494,7 @@
         "Duro Safe - Waterproof Mattress Protector": 1100,
         "Prana Pocket Spring Latex Mattress": 29146,
         "Tatva Natural Latex and Coir Mattress": 27817,
-        "LiveIn 2 in 1 Dual Sided Roll Pack Mattress": 5889,
+        "LiveIn 2 in 1 Dual Sided Roll Pack Mattress": 6539,
         "Happy Soft Lightweight High Quality Fibre Pillow": 1140,
         "Bliss High Quality Fibre Pillow": 950,
         "Avalon - Rocking & Rotating Single Seater Fabric Recliner in Twilight Blue Colour": 24699,
@@ -559,7 +561,7 @@
         "Avalon Motorized Electric Powered Brown Fabric Recliner": 27999,
         "Avalon Motorized Electric Powered Beige Fabric Recliner": 27999,
         "LiveIn Orthopedic Memory Foam Mattress": 8739,
-        "LiveIn Bounce Pocket Spring Mattress": 7959,
+        "LiveIn Bounce Pocket Spring Mattress": 8839,
         "Avalon Dark Brown Fabric Recliner": 18999,
         "Avalon Sap Green Fabric Recliner": 18999,
         "Twilight Blue Ottoman": 6099,
@@ -572,7 +574,7 @@
         "Avalon Grey Fabric Recliner": 18999,
         "Avalon Brown Fabric Recliner": 18999,
         "Avalon Beige Fabric Recliner": 18999,
-        "LiveIn  Memory Foam Mattress": 7689
+        "LiveIn  Memory Foam Mattress": 8539
       },
       "on_sale": true,
       "count": 414,
@@ -591,11 +593,11 @@
       "platform": "shopify",
       "products": {
         "Set of 2 Hybrid Pillow - Bundle": 3249,
-        "Emma Performance Combo": 26497,
-        "Emma Eden Combo": 32588,
-        "Emma Original Combo": 14897,
+        "Performance Combo": 26497,
+        "Eden Combo": 32588,
+        "Original Combo": 14897,
         "Emma Mattress Protector - Bundle": 1349,
-        "Emma Hybrid Combo": 19797,
+        "Hybrid Combo": 19797,
         "Emma Storage Pods - Set of 1": 7999,
         "Emma Storage Pods - Set of 4": 22990,
         "Emma Storage Pods - Set of 2": 11990,
@@ -648,17 +650,17 @@
         "Sofa Drip - 1 Seater Sofa (Fabric, Sandstone Beige)": 10399,
         "Sofa Drip - 2 Seater Sofa (Fabric, Sandstone Beige)": 14799,
         "Sofa Drip - 3 Seater Sofa (Fabric, Sandstone Beige)": 18499,
-        "Flip - Dual Sided Foam Mattress with Firm & Soft Sides - White": 4979,
-        "Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White": 6859,
-        "Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Ivory White": 8039,
-        "Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey": 8049,
-        "Boing - 3 Zone Pocket Spring Mattress with HR Foam, Zero Partner Disturbance & Spinal Support - Black": 6449,
+        "Flip - Dual Sided Foam Mattress with Firm & Soft Sides - White": 5529,
+        "Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White": 7619,
+        "Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Ivory White": 8929,
+        "Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey": 8939,
+        "Boing - 3 Zone Pocket Spring Mattress with HR Foam, Zero Partner Disturbance & Spinal Support - Black": 7169,
         "Laxe Nature Ultra Mattress - Ivory White": 8917,
         "Recliner RX5 - Fabric (Grey, One Seater)": 15499,
-        "Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Pearl White": 8039,
-        "Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Ivory White": 8049,
-        "Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey": 6859,
-        "Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey": 4979,
+        "Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Pearl White": 8929,
+        "Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Ivory White": 8939,
+        "Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey": 7619,
+        "Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey": 5529,
         "Premium Soft Chenille Throw for Sofa, Bed & Couch-Grey": 999,
         "Recliner RX5 Ultra - One Seater (Classic Blue)": 15999,
         "Recliner RX5 Ultra - One Seater (Monument Grey)": 15999,
@@ -936,8 +938,8 @@
         "Luna Euro Top - 3 Zone Pocket Spring Mattress with Zero Partner Disturbance": 15407,
         "Sense Ortho Ultra Mattress - Ivory White": 9692,
         "Napster Mini Mattress": 3399,
-        "Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep": 12449,
-        "Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep": 15119
+        "Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep": 13829,
+        "Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep": 16799
       },
       "on_sale": true,
       "count": 310,
@@ -1058,6 +1060,7 @@
     "sleepycat": {
       "platform": "shopify",
       "products": {
+        "Pro Travel Neck Pillow": 1439,
         "Tote Bag": 199,
         "Kairo Recliner": 19999,
         "Carbon Mattress": 6499,
@@ -1147,7 +1150,7 @@
         "Hybrid Latex Mattress": 10099
       },
       "on_sale": true,
-      "count": 87,
+      "count": 88,
       "offer": 15,
       "signals": {
         "quiz": true,

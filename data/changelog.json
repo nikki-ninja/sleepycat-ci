@@ -1,5 +1,137 @@
 [
   {
+    "date": "2026-12-01",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Pro Travel Neck Pillow' at Rs 1,439"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep' Rs 15,119 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep' Rs 12,449 ↑ Rs 13,829"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey' Rs 4,979 ↑ Rs 5,529"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey' Rs 6,859 ↑ Rs 7,619"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Ivory White' Rs 8,049 ↑ Rs 8,939"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Pearl White' Rs 8,039 ↑ Rs 8,929"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Boing - 3 Zone Pocket Spring Mattress with HR Foam, Zero Partner Disturbance & Spinal Support - Black' Rs 6,449 ↑ Rs 7,169"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey' Rs 8,049 ↑ Rs 8,939"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Ivory White' Rs 8,039 ↑ Rs 8,929"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White' Rs 6,859 ↑ Rs 7,619"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - White' Rs 4,979 ↑ Rs 5,529"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Hybrid Combo' at Rs 19,797"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Original Combo' at Rs 14,897"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Eden Combo' at Rs 32,588"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Performance Combo' at Rs 26,497"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'LiveIn  Memory Foam Mattress' Rs 7,689 ↑ Rs 8,539"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'LiveIn Bounce Pocket Spring Mattress' Rs 7,959 ↑ Rs 8,839"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'LiveIn 2 in 1 Dual Sided Roll Pack Mattress' Rs 5,889 ↑ Rs 6,539"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Grand Elite Mattress' Rs 119,000 ↑ Rs 132,000"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho Hybrid Snowtec Mattress' at Rs 28,290"
+  },
+  {
+    "date": "2026-12-01",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho Hybrid Snowtec Mattress - Custom' at Rs 29,690"
+  },
+  {
     "date": "2026-11-30",
     "brand": "tsc",
     "type": "offer",
@@ -2266,137 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Bamboo Feel Terry Fabric Waterproof Mattress Protector, (78 x 60 inches, Queen Size, Deep Teal)' Rs 809 ↑ Rs 899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Teal Pop Blue)' Rs 15,200 ↑ Rs 16,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Teal Pop Blue)' Rs 23,750 ↑ Rs 25,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Teal Pop Blue)' Rs 31,350 ↑ Rs 33,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Lemon Zing Yellow)' Rs 15,200 ↑ Rs 16,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Lemon Zing Yellow)' Rs 23,750 ↑ Rs 25,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Lemon Zing Yellow)' Rs 31,350 ↑ Rs 33,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Pepper Crush Grey)' Rs 15,200 ↑ Rs 16,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Pepper Crush Grey)' Rs 23,750 ↑ Rs 25,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Pepper Crush Grey)' Rs 31,350 ↑ Rs 33,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Cocoa Rush Brown)' Rs 15,200 ↑ Rs 16,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Cocoa Rush Brown)' Rs 23,750 ↑ Rs 25,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Cocoa Rush Brown)' Rs 31,350 ↑ Rs 33,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Comforter - Reversible Microfiber Comforter (Deep Teal And Ash Grey )' Rs 1,169 ↑ Rs 1,299"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bubbles - 3 Seater Sofa (Fabric, Flint Grey)' Rs 34,199 ↑ Rs 35,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bubbles - 3 Seater Sofa (Fabric, Canyon Rose)' Rs 34,199 ↑ Rs 35,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bubbles - 3 Seater Sofa (Fabric, Teal Blue)' Rs 34,199 ↑ Rs 35,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bubbles - 2 Seater Sofa (Fabric, Flint Grey)' Rs 25,649 ↑ Rs 26,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bubbles - 2 Seater Sofa (Fabric, Canyon Rose)' Rs 25,649 ↑ Rs 26,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Bubbles - 2 Seater Sofa (Fabric, Teal Blue)' Rs 25,649 ↑ Rs 26,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Berry Blush Pink)' Rs 15,200 ↑ Rs 16,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Berry Blush Pink)' Rs 23,750 ↑ Rs 25,000"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Berry Blush Pink)' Rs 31,350 ↑ Rs 33,000"
   }
 ]
