@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-03",
+    "brand": "duroflex",
+    "type": "offer",
+    "text": "headline offer now 28% off"
+  },
+  {
+    "date": "2026-12-03",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Electric Blanket' at Rs 5,999"
+  },
+  {
     "date": "2026-12-01",
     "brand": "sleepycat",
     "type": "new-product",
@@ -2386,17 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Bamboo Feel Terry Fabric Waterproof Mattress Protector, (72 x 72 inches, King Size, Beetroot)' Rs 899 ↑ Rs 999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Bamboo Feel Terry Fabric Waterproof Mattress Protector, (72 x 36 inches, Single Size, Deep Teal)' Rs 669 ↑ Rs 749"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Bamboo Feel Terry Fabric Waterproof Mattress Protector, (78 x 60 inches, Queen Size, Deep Teal)' Rs 809 ↑ Rs 899"
   }
 ]

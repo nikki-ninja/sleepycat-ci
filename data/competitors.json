@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-01T20:40:32.449158Z",
-  "date": "2026-12-01",
+  "generated": "2026-12-03T01:51:11.222476Z",
+  "date": "2026-12-03",
   "brands": {
     "tsc": {
       "platform": "shopify",
       "products": {
+        "Smart Electric Blanket": 5999,
         "Smart Ortho Hybrid Snowtec Mattress - Custom": 29690,
         "Smart Ortho Hybrid Snowtec Mattress": 28290,
         "Luxe Motorised Recliner Sofa (PowerLift)": 49990,
@@ -93,7 +94,7 @@
         "Bamboo Mattress Protector": 2399
       },
       "on_sale": true,
-      "count": 86,
+      "count": 87,
       "offer": 40,
       "signals": {
         "quiz": true,
@@ -578,7 +579,7 @@
       },
       "on_sale": true,
       "count": 414,
-      "offer": 5,
+      "offer": 28,
       "signals": {
         "quiz": true,
         "emi": false,
