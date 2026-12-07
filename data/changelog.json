@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-07",
+    "brand": "duroflex",
+    "type": "offer",
+    "text": "headline offer now 5% off"
+  },
+  {
     "date": "2026-12-05",
     "brand": "sleepyhead",
     "type": "price",
@@ -2392,11 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Sofa Yolo - 1 Seater Sofa (Fabric, Avocado Green)' Rs 9,519 ↑ Rs 11,199"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Yolo - 1 Seater Sofa (Fabric, Berry Blue)' Rs 9,519 ↑ Rs 11,199"
   }
 ]

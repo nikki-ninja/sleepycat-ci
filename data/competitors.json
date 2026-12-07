@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T11:35:12.423480Z",
-  "date": "2026-12-06",
+  "generated": "2026-12-07T12:54:18.849301Z",
+  "date": "2026-12-07",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -579,7 +579,7 @@
       },
       "on_sale": true,
       "count": 414,
-      "offer": 10,
+      "offer": 5,
       "signals": {
         "quiz": true,
         "emi": false,
