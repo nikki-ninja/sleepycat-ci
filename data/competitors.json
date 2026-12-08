@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T12:54:18.849301Z",
-  "date": "2026-12-07",
+  "generated": "2026-12-08T14:03:28.715831Z",
+  "date": "2026-12-08",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -1009,11 +1009,10 @@
         "Sleepzz Pillow": 719,
         "Petalz Pillow": 1349,
         "Chimera Pillow": 1484,
-        "Diamond Foam Mattress": 11237,
-        "New Ortho Coir Mattress": 15301
+        "Diamond Foam Mattress": 11237
       },
       "on_sale": true,
-      "count": 53,
+      "count": 52,
       "offer": 25,
       "signals": {
         "quiz": false,
