@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-12-09",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - '100% Cotton Sateen Fitted Sheet Set' at Rs 1,599"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - '100% Cotton Percale Fitted Sheet Set' at Rs 1,121"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Knitted Jersey Fitted Sheet Set' at Rs 1,249"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Buttery Soft Microfiber Flat Sheet Set' at Rs 999"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - '100% Cotton Percale Flat Sheet Set' at Rs 1,699"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep' Rs 15,119 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep' Rs 12,449 ↑ Rs 13,829"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey' Rs 4,979 ↑ Rs 5,529"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey' Rs 6,859 ↑ Rs 7,619"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Ivory White' Rs 8,049 ↑ Rs 8,939"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Pearl White' Rs 8,039 ↑ Rs 8,929"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey' Rs 8,049 ↑ Rs 8,939"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Ivory White' Rs 8,039 ↑ Rs 8,929"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White' Rs 6,859 ↑ Rs 7,619"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - White' Rs 4,979 ↑ Rs 5,529"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "duroflex",
+    "type": "offer",
+    "text": "headline offer now 28% off"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'LiveIn  Memory Foam Mattress' Rs 7,689 ↑ Rs 8,539"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'LiveIn Bounce Pocket Spring Mattress' Rs 7,959 ↑ Rs 8,839"
+  },
+  {
+    "date": "2026-12-09",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'LiveIn 2 in 1 Dual Sided Roll Pack Mattress' Rs 5,889 ↑ Rs 6,539"
+  },
+  {
     "date": "2026-12-07",
     "brand": "duroflex",
     "type": "offer",
@@ -2284,119 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink)' Rs 15,719 ↑ Rs 18,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX6 - Single Seater Suede Fabric Recliner (Basil Green)' Rs 16,149 ↑ Rs 18,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX6 - Single Seater Suede Fabric Recliner (Mocha Brown)' Rs 16,149 ↑ Rs 18,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX5 - Plush Leatherette (Glossy Black, One Seater)' Rs 13,069 ↑ Rs 15,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX5 - Plush Leatherette (Cedar Wood Brown, One Seater)' Rs 13,069 ↑ Rs 15,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX5 - Fabric (Cocoa Brown, One Seater)' Rs 13,069 ↑ Rs 15,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX5 - Fabric (Mocha Brown, One Seater)' Rs 13,069 ↑ Rs 15,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Berry Blue' Rs 22,059 ↑ Rs 26,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Lilly Pink' Rs 22,059 ↑ Rs 26,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Oyster Grey' Rs 22,059 ↑ Rs 26,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Avocado Green' Rs 22,059 ↑ Rs 26,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Avocado Green' Rs 27,549 ↑ Rs 33,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Berry Blue' Rs 27,549 ↑ Rs 33,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Lilly Pink' Rs 27,549 ↑ Rs 33,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Oyster Grey' Rs 27,549 ↑ Rs 33,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 + 2 Seater Lounger Sofa with Adjustable Backrest (Avocado Green)' Rs 57,474 ↑ Rs 60,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 + 2 Seater Lounger Sofa with Adjustable Backrest (Berry Blue)' Rs 52,629 ↑ Rs 60,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 + 2 Seater Lounger Sofa with Adjustable Backrest (Lilly Pink)' Rs 52,629 ↑ Rs 60,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Tilt - 3 + 2 Seater Lounger Sofa with Adjustable Backrest (Oyster Grey)' Rs 52,629 ↑ Rs 60,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sofa Yolo - 1 Seater Sofa (Fabric, Avocado Green)' Rs 9,519 ↑ Rs 11,199"
   }
 ]
