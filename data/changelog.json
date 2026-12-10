@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-10",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Natural Coir Mattress' Rs 4,031 ↓ Rs 3,830"
+  },
+  {
+    "date": "2026-12-10",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Spinel Ortho Foam Mattress' Rs 5,624 ↓ Rs 5,343"
+  },
+  {
+    "date": "2026-12-10",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Rutile Coir Mattress' Rs 6,056 ↓ Rs 5,797"
+  },
+  {
+    "date": "2026-12-10",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Dual Roll Pack' Rs 3,716 ↓ Rs 3,559"
+  },
+  {
     "date": "2026-12-09",
     "brand": "sleepycat",
     "type": "new-product",
@@ -2374,29 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Recliner RX7 - Motorized Fabric recliner (Berry Blue, One Seater)' Rs 22,859 ↑ Rs 26,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX7 - Motorized Fabric Recliner (Egyptian Brown, One Seater)' Rs 22,859 ↑ Rs 26,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX6 - Single Seater Fabric Recliner (Berry Blue)' Rs 15,719 ↑ Rs 18,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX6 - Single Seater Fabric Recliner (Sesame Grey)' Rs 15,719 ↑ Rs 18,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink)' Rs 15,719 ↑ Rs 18,499"
   }
 ]
