@@ -1,5 +1,317 @@
 [
   {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepycat",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "springtek",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "kurlon",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "sleepyhead",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "emma",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "duroflex",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "flo",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2026-12-12",
+    "brand": "tsc",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
     "date": "2026-12-11",
     "brand": "sleepycat",
     "type": "offer",
@@ -2086,317 +2398,5 @@
     "brand": "tsc",
     "type": "price",
     "text": "'Milano Recliner Sofa' Rs 99,999 ↑ Rs 103,999"
-  },
-  {
-    "date": "2026-11-09",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Ultron Premium Ergonomic Office Chair' Rs 34,999 ↑ Rs 37,999"
-  },
-  {
-    "date": "2026-11-09",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Seattle Recliner Sofa' Rs 119,999 ↑ Rs 121,999"
-  },
-  {
-    "date": "2026-11-09",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'WaveX Full Body Massager' Rs 189,900 ↑ Rs 199,990"
-  },
-  {
-    "date": "2026-11-09",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'AeroPro Adjustable Desk' Rs 21,499 ↑ Rs 21,999"
-  },
-  {
-    "date": "2026-11-09",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Grand Elite Mattress' Rs 103,900 ↑ Rs 119,000"
-  },
-  {
-    "date": "2026-11-07",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Noa Recliner' Rs 14,399 ↑ Rs 17,999"
-  },
-  {
-    "date": "2026-11-07",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'150 GSM Cotton-soft Microfiber Sheet Set' Rs 849 ↑ Rs 999"
-  },
-  {
-    "date": "2026-11-07",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lycra Mattress Protector' Rs 699 ↑ Rs 799"
-  },
-  {
-    "date": "2026-11-07",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'200 TC Percale Flat Bedsheets' Rs 1,449 ↑ Rs 1,699"
-  },
-  {
-    "date": "2026-11-07",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Carbon Mattress' Rs 4,499 ↑ Rs 6,499"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "offer",
-    "text": "headline offer now 15% off"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Hybrid Latex Mattress' Rs 8,499 ↑ Rs 10,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'SoftTouch Memory Foam Pillow' Rs 749 ↑ Rs 999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour SoftTouch Memory Foam Pillow' Rs 849 ↑ Rs 1,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dog Bed' Rs 1,249 ↑ Rs 1,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'300 TC Sateen Fitted BedSheet' Rs 1,349 ↑ Rs 1,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Ultima Memory Foam Mattress' Rs 11,499 ↑ Rs 13,299"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Ultima Natural Latex Mattress' Rs 14,499 ↑ Rs 18,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Memory Foam Mattress Topper' Rs 3,049 ↑ Rs 3,595"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Cloud Mattress' Rs 12,999 ↑ Rs 16,199"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Microfiber Mattress Topper' Rs 3,049 ↑ Rs 4,449"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Baby Mattress' Rs 1,999 ↑ Rs 2,699"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Mattress Protector' Rs 599 ↑ Rs 679"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Cuddle Pillow' Rs 1,499 ↑ Rs 1,799"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dual Comfort Pillow' Rs 1,849 ↑ Rs 2,149"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Fiber Lite Pillow' Rs 699 ↑ Rs 899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Marshmallow Pillow' Rs 1,449 ↑ Rs 1,699"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Cloud Pillow' Rs 799 ↑ Rs 999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Hybrid Pillow' Rs 1,499 ↑ Rs 1,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Natural Latex Pillow' Rs 1,999 ↑ Rs 2,330"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour Natural Latex Pillow' Rs 1,999 ↑ Rs 2,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'CoolTEC Memory Foam Pillow' Rs 1,949 ↑ Rs 2,299"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour CoolTEC Memory Foam Pillow' Rs 1,699 ↑ Rs 1,999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Travel Neck Pillow' Rs 899 ↑ Rs 999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dog Bed Orthopedic' Rs 1,899 ↑ Rs 2,099"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'200 TC Percale Fitted Bedsheet Set' Rs 999 ↑ Rs 1,121"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'300 TC Sateen Duvet Cover' Rs 2,149 ↑ Rs 2,399"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'200 TC Percale Duvet Cover' Rs 1,599 ↑ Rs 1,799"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Jersey Duvet Cover' Rs 1,599 ↑ Rs 1,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Luxe Comforter' Rs 2,949 ↑ Rs 3,549"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Weighted Blanket' Rs 4,199 ↑ Rs 4,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'All Season Reversible Comforter' Rs 1,549 ↑ Rs 1,699"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Winter Reversible Comforter' Rs 2,249 ↑ Rs 2,699"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Muslin Throw' Rs 2,149 ↑ Rs 2,899"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Knitted Throw' Rs 1,799 ↑ Rs 2,699"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Jersey Fitted Sheets' Rs 1,049 ↑ Rs 1,249"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Microfiber Slim pillow' Rs 799 ↑ Rs 949"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Memory Foam Slim Pillow' Rs 699 ↑ Rs 999"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Grid pillow' Rs 1,999 ↑ Rs 2,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Winter Luxe Comforter' Rs 3,349 ↑ Rs 3,939"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Comforter' Rs 1,249 ↑ Rs 1,599"
-  },
-  {
-    "date": "2026-11-06",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'300 TC Sateen Pillow Cases' Rs 749 ↑ Rs 809"
   }
 ]
