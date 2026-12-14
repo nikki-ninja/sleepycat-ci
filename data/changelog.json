@@ -1,5 +1,71 @@
 [
   {
+    "date": "2026-12-14",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Seika Recliner' Rs 20,239 ↑ Rs 21,999"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'CoolTEC Memory Foam Pillow' at Rs 2,299"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Contour CoolTEC Memory Foam Pillow' at Rs 1,999"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Microfiber Slim Pillow' at Rs 949"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Memory Foam Slim Pillow' at Rs 999"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Grid Pillow' at Rs 2,599"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'AeroPlus Adjustable Desk' Rs 17,999 ↑ Rs 18,999"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'XGen Pro Gaming Chair' Rs 20,990 ↑ Rs 21,999"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Tranquo Massager Chair' Rs 21,999 ↑ Rs 22,999"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Stylux Ergonomic Office Chair' Rs 15,001 ↑ Rs 16,999"
+  },
+  {
+    "date": "2026-12-14",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Grand Elite Mattress' Rs 132,000 ↓ Rs 119,000"
+  },
+  {
     "date": "2026-12-13",
     "brand": "sleepycat",
     "type": "ux",
@@ -2332,71 +2398,5 @@
     "brand": "tsc",
     "type": "price",
     "text": "'XGen Pro Gaming Chair' Rs 21,999 ↓ Rs 20,990"
-  },
-  {
-    "date": "2026-11-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Tranquo Massager Chair' Rs 22,999 ↓ Rs 21,999"
-  },
-  {
-    "date": "2026-11-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Stylux Ergonomic Office Chair' Rs 16,999 ↓ Rs 15,001"
-  },
-  {
-    "date": "2026-11-24",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Steel Grey Fabric 2 Seater Sofa' at Rs 41,299"
-  },
-  {
-    "date": "2026-11-24",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Yam Yellow Fabric 2 Seater Sofa' at Rs 41,299"
-  },
-  {
-    "date": "2026-11-24",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Oatmeal Beige Fabric 3 Seater Sofa' at Rs 47,999"
-  },
-  {
-    "date": "2026-11-24",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Steel Grey Fabric 3 Seater Sofa' at Rs 47,999"
-  },
-  {
-    "date": "2026-11-24",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Yam Yellow Fabric 3 Seater Sofa' at Rs 47,999"
-  },
-  {
-    "date": "2026-11-23",
-    "brand": "flo",
-    "type": "price",
-    "text": "'Flo Adjustable Pillow (Fibre)' Rs 929 ↑ Rs 959"
-  },
-  {
-    "date": "2026-11-23",
-    "brand": "flo",
-    "type": "price",
-    "text": "'Flo Aloe Vera Gel Infused Waterproof Mattress Protector' Rs 650 ↑ Rs 671"
-  },
-  {
-    "date": "2026-11-23",
-    "brand": "flo",
-    "type": "price",
-    "text": "'Set of 2 Eye Masks' Rs 433 ↑ Rs 447"
-  },
-  {
-    "date": "2026-11-23",
-    "brand": "flo",
-    "type": "price",
-    "text": "'Flo Adjustable Pillow (Memory Foam)' Rs 1,549 ↑ Rs 1,599"
   }
 ]
