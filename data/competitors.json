@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T18:48:01.385058Z",
-  "date": "2026-12-14",
+  "generated": "2026-12-15T22:48:48.763259Z",
+  "date": "2026-12-15",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -581,7 +581,7 @@
       "offer": 28,
       "signals": {
         "quiz": true,
-        "emi": false,
+        "emi": true,
         "trial": true,
         "reviews": true,
         "whatsapp": true,
@@ -957,6 +957,8 @@
     "kurlon": {
       "platform": "shopify",
       "products": {
+        "Aaram Eco Mattress": 3449,
+        "Easy Star Eco Mattress": 3643,
         "Element Bedsheet King": 400,
         "Duorest Latex": 12119,
         "OrthoMagic Premium  Mattress": 23354,
@@ -1011,7 +1013,7 @@
         "Diamond Foam Mattress": 11237
       },
       "on_sale": true,
-      "count": 52,
+      "count": 54,
       "offer": 25,
       "signals": {
         "quiz": false,

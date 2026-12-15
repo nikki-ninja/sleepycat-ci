@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-15",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Easy Star Eco Mattress' at Rs 3,643"
+  },
+  {
+    "date": "2026-12-15",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Aaram Eco Mattress' at Rs 3,449"
+  },
+  {
+    "date": "2026-12-15",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "added homepage 'emi' signal"
+  },
+  {
     "date": "2026-12-14",
     "brand": "sleepycat",
     "type": "price",
@@ -2380,23 +2398,5 @@
     "brand": "tsc",
     "type": "price",
     "text": "'Smart Luxe Pro SnowTec Mattress' Rs 21,490 ↓ Rs 19,890"
-  },
-  {
-    "date": "2026-11-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Pro Mattress - Custom' Rs 19,590 ↓ Rs 17,890"
-  },
-  {
-    "date": "2026-11-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Pro Mattress' Rs 18,490 ↓ Rs 16,890"
-  },
-  {
-    "date": "2026-11-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'XGen Pro Gaming Chair' Rs 21,999 ↓ Rs 20,990"
   }
 ]
