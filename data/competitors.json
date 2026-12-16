@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T22:48:48.763259Z",
-  "date": "2026-12-15",
+  "generated": "2026-12-16T14:04:36.847600Z",
+  "date": "2026-12-16",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -62,8 +62,7 @@
         "Bamboo Mattress Protector  - Custom": 2099,
         "Luxe Motorised Recliner Sofa (2-seater)": 70999,
         "AeroPlus Adjustable Desk": 18999,
-        "Smart Luxe Hybrid Pillow": 2399,
-        "Smart Luxe Hybrid Pillow 2\"": 1999,
+        "Smart Luxe Hybrid Pillow": 1999,
         "Ortho Comfort Cushion Combo": 3399,
         "The Sleep Company Luxe Motorised Recliner Sofa": 32499,
         "Smart Ortho Royale Mattress-Custom": 43490,
@@ -94,7 +93,7 @@
         "Bamboo Mattress Protector": 2399
       },
       "on_sale": true,
-      "count": 87,
+      "count": 86,
       "offer": 40,
       "signals": {
         "quiz": true,

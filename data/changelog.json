@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-16",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Hybrid Pillow' Rs 2,399 ↓ Rs 1,999"
+  },
+  {
     "date": "2026-12-15",
     "brand": "kurlon",
     "type": "new-product",
@@ -2392,11 +2398,5 @@
     "brand": "tsc",
     "type": "price",
     "text": "'Smart Luxe Pro SnowTec Mattress - Custom' Rs 22,790 ↓ Rs 20,990"
-  },
-  {
-    "date": "2026-11-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Pro SnowTec Mattress' Rs 21,490 ↓ Rs 19,890"
   }
 ]
