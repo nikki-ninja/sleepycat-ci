@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-20",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'T-Shirt' at Rs 499"
+  },
+  {
     "date": "2026-12-19",
     "brand": "sleepycat",
     "type": "price",
@@ -2392,11 +2398,5 @@
     "brand": "emma",
     "type": "new-product",
     "text": "new SKU live - 'Original Combo' at Rs 14,897"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Eden Combo' at Rs 32,588"
   }
 ]

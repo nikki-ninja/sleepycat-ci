@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T08:58:19.844579Z",
-  "date": "2026-12-19",
+  "generated": "2026-12-20T09:08:22.667125Z",
+  "date": "2026-12-20",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -1059,6 +1059,7 @@
     "sleepycat": {
       "platform": "shopify",
       "products": {
+        "T-Shirt": 499,
         "Pro Travel Neck Pillow": 1439,
         "Tote Bag": 199,
         "Kairo Recliner": 18999,
@@ -1149,7 +1150,7 @@
         "Hybrid Latex Mattress": 10099
       },
       "on_sale": true,
-      "count": 88,
+      "count": 89,
       "offer": 15,
       "signals": {
         "quiz": true,
