@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T09:08:22.667125Z",
-  "date": "2026-12-20",
+  "generated": "2026-12-21T10:15:39.115270Z",
+  "date": "2026-12-21",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -955,6 +955,7 @@
     "kurlon": {
       "platform": "shopify",
       "products": {
+        "Meadow Non Storage Bed": 44545,
         "Aaram Eco Mattress": 3449,
         "Easy Star Eco Mattress": 3643,
         "Element Bedsheet King": 400,
@@ -1011,7 +1012,7 @@
         "Diamond Foam Mattress": 11237
       },
       "on_sale": true,
-      "count": 54,
+      "count": 55,
       "offer": 25,
       "signals": {
         "quiz": false,

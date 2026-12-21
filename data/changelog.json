@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-21",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Meadow Non Storage Bed' at Rs 44,545"
+  },
+  {
     "date": "2026-12-20",
     "brand": "sleepycat",
     "type": "new-product",
@@ -2392,11 +2398,5 @@
     "brand": "emma",
     "type": "new-product",
     "text": "new SKU live - 'Hybrid Combo' at Rs 19,797"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Original Combo' at Rs 14,897"
   }
 ]
