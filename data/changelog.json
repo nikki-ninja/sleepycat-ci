@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-22",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Cove Queen Non Storage Bed' at Rs 51,817"
+  },
+  {
+    "date": "2026-12-22",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Tarro Printed Recliner' at Rs 44,181"
+  },
+  {
+    "date": "2026-12-22",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Tarro Leatherette Recliner' at Rs 42,999"
+  },
+  {
+    "date": "2026-12-22",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Meadow Storage Bed' at Rs 56,363"
+  },
+  {
     "date": "2026-12-21",
     "brand": "kurlon",
     "type": "new-product",
@@ -2374,29 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey' Rs 8,049 ↑ Rs 8,939"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Ivory White' Rs 8,039 ↑ Rs 8,929"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White' Rs 6,859 ↑ Rs 7,619"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - White' Rs 4,979 ↑ Rs 5,529"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Hybrid Combo' at Rs 19,797"
   }
 ]

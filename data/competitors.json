@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T10:15:39.115270Z",
-  "date": "2026-12-21",
+  "generated": "2026-12-22T09:56:48.279782Z",
+  "date": "2026-12-22",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -955,6 +955,10 @@
     "kurlon": {
       "platform": "shopify",
       "products": {
+        "Meadow Storage Bed": 56363,
+        "Tarro Leatherette Recliner": 42999,
+        "Tarro Printed Recliner": 44181,
+        "Cove Queen Non Storage Bed": 51817,
         "Meadow Non Storage Bed": 44545,
         "Aaram Eco Mattress": 3449,
         "Easy Star Eco Mattress": 3643,
@@ -1012,7 +1016,7 @@
         "Diamond Foam Mattress": 11237
       },
       "on_sale": true,
-      "count": 55,
+      "count": 59,
       "offer": 25,
       "signals": {
         "quiz": false,
