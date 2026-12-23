@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-23",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - '200 TC Percale Pillow Cases – Cuddle' at Rs 439"
+  },
+  {
+    "date": "2026-12-23",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - '300 TC Sateen Pillow Cases – Cuddle' at Rs 639"
+  },
+  {
+    "date": "2026-12-23",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Satin Pillow Cases – Cuddle' at Rs 689"
+  },
+  {
+    "date": "2026-12-23",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Jersey Pillow Cases – Cuddle' at Rs 399"
+  },
+  {
+    "date": "2026-12-23",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'New Ortho Coir Mattress' at Rs 15,301"
+  },
+  {
+    "date": "2026-12-23",
+    "brand": "duroflex",
+    "type": "offer",
+    "text": "headline offer now 3% off"
+  },
+  {
     "date": "2026-12-22",
     "brand": "kurlon",
     "type": "new-product",
@@ -2362,41 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep' Rs 12,449 ↑ Rs 13,829"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey' Rs 4,979 ↑ Rs 5,529"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey' Rs 6,859 ↑ Rs 7,619"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Ivory White' Rs 8,049 ↑ Rs 8,939"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Pearl White' Rs 8,039 ↑ Rs 8,929"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Boing - 3 Zone Pocket Spring Mattress with HR Foam, Zero Partner Disturbance & Spinal Support - Black' Rs 6,449 ↑ Rs 7,169"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey' Rs 8,049 ↑ Rs 8,939"
   }
 ]

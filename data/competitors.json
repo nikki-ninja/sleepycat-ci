@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T09:56:48.279782Z",
-  "date": "2026-12-22",
+  "generated": "2026-12-23T09:42:09.385423Z",
+  "date": "2026-12-23",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -576,7 +576,7 @@
       },
       "on_sale": true,
       "count": 413,
-      "offer": 28,
+      "offer": 3,
       "signals": {
         "quiz": true,
         "emi": true,
@@ -955,6 +955,7 @@
     "kurlon": {
       "platform": "shopify",
       "products": {
+        "New Ortho Coir Mattress": 15301,
         "Meadow Storage Bed": 56363,
         "Tarro Leatherette Recliner": 42999,
         "Tarro Printed Recliner": 44181,
@@ -1016,7 +1017,7 @@
         "Diamond Foam Mattress": 11237
       },
       "on_sale": true,
-      "count": 59,
+      "count": 60,
       "offer": 25,
       "signals": {
         "quiz": false,
@@ -1100,12 +1101,16 @@
         "2 Inch Memory Foam Mattress Topper": 4319,
         "Seika Recliner": 20899,
         "Enso Recliner": 28799,
+        "Jersey Pillow Cases – Cuddle": 399,
         "Jersey Pillow Cases": 449,
         "Satin Pillow Cases": 639,
+        "Satin Pillow Cases – Cuddle": 689,
         "300 TC Sateen Pillow Cases": 719,
         "Summer Comforter": 1439,
+        "300 TC Sateen Pillow Cases – Cuddle": 639,
         "Winter Luxe Comforter": 3539,
         "Grid Pillow": 2599,
+        "200 TC Percale Pillow Cases – Cuddle": 439,
         "200 TC Percale Pillow Cases": 479,
         "Memory Foam Slim Pillow": 899,
         "Microfiber Slim Pillow": 949,
@@ -1155,7 +1160,7 @@
         "Hybrid Latex Mattress": 10099
       },
       "on_sale": true,
-      "count": 89,
+      "count": 93,
       "offer": 15,
       "signals": {
         "quiz": true,
