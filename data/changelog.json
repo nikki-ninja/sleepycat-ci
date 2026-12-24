@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-24",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
     "date": "2026-12-23",
     "brand": "sleepycat",
     "type": "new-product",
@@ -2392,11 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep' Rs 15,119 ↑ Rs 16,799"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep' Rs 12,449 ↑ Rs 13,829"
   }
 ]

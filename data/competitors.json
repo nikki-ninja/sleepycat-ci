@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T09:42:09.385423Z",
-  "date": "2026-12-23",
+  "generated": "2026-12-24T09:58:00.056637Z",
+  "date": "2026-12-24",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -579,7 +579,7 @@
       "offer": 3,
       "signals": {
         "quiz": true,
-        "emi": true,
+        "emi": false,
         "trial": true,
         "reviews": true,
         "whatsapp": true,
