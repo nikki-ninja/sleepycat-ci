@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-25",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Meadow Non Storage Bed' Rs 44,545 ↑ Rs 51,869"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Cove Queen Non Storage Bed' Rs 51,817 ↑ Rs 70,979"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Tarro Printed Recliner' Rs 44,181 ↑ Rs 66,429"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Tarro Leatherette Recliner' Rs 42,999 ↑ Rs 65,519"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "kurlon",
+    "type": "price",
+    "text": "'Meadow Storage Bed' Rs 56,363 ↑ Rs 74,619"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Mattress' Rs 13,990 ↓ Rs 13,490"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Mattress - Custom' Rs 15,890 ↓ Rs 15,390"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho SnowTec Cooling Technology' Rs 16,990 ↓ Rs 16,490"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho SnowTec Cooling Technology-Custom' Rs 17,990 ↓ Rs 17,490"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Vienna Recliner Sofa' Rs 103,999 ↓ Rs 99,999"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Seattle Recliner Sofa' Rs 121,999 ↓ Rs 117,999"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Brooklyn Recliner Sofa' Rs 116,999 ↓ Rs 110,999"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Toronto Recliner Sofa' Rs 94,999 ↓ Rs 90,999"
+  },
+  {
+    "date": "2026-12-25",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Valencia Recliner Sofa' Rs 99,999 ↓ Rs 95,999"
+  },
+  {
     "date": "2026-12-24",
     "brand": "duroflex",
     "type": "ux",
@@ -2314,89 +2398,5 @@
     "brand": "sleepycat",
     "type": "price",
     "text": "'Aeroflow Mattress Topper' Rs 3,399 ↓ Rs 3,229"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Natural Latex Mattress Topper' Rs 7,224 ↓ Rs 6,863"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Original Mattress' Rs 6,549 ↓ Rs 6,025"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Baby Natural Latex Mattress' Rs 6,299 ↓ Rs 5,984"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Quilted Mattress Protector' Rs 989 ↓ Rs 940"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pet Mat' Rs 1,124 ↓ Rs 1,068"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Noa Recliner' Rs 17,999 ↓ Rs 16,559"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lycra Mattress Protector' Rs 799 ↓ Rs 759"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Carbon Mattress' Rs 6,499 ↓ Rs 5,004"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Kairo Recliner' Rs 19,999 ↓ Rs 18,399"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "duroflex",
-    "type": "price",
-    "text": "'Duropedic Airboost Livein Mattress | 1 lakh+ Adaptive Nano fibres | Medium Firm | 10 yr warranty | 100 nights trial' Rs 10,799 ↑ Rs 11,015"
-  },
-  {
-    "date": "2026-12-03",
-    "brand": "duroflex",
-    "type": "offer",
-    "text": "headline offer now 28% off"
-  },
-  {
-    "date": "2026-12-03",
-    "brand": "tsc",
-    "type": "new-product",
-    "text": "new SKU live - 'Smart Electric Blanket' at Rs 5,999"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Pro Travel Neck Pillow' at Rs 1,439"
-  },
-  {
-    "date": "2026-12-01",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep' Rs 15,119 ↑ Rs 16,799"
   }
 ]
