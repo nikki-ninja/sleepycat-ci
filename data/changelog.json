@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-26",
+    "brand": "tsc",
+    "type": "offer",
+    "text": "headline offer now 45% off"
+  },
+  {
     "date": "2026-12-25",
     "brand": "kurlon",
     "type": "price",
@@ -2392,11 +2398,5 @@
     "brand": "sleepycat",
     "type": "price",
     "text": "'Car Neck Pillow' Rs 899 ↓ Rs 854"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Aeroflow Mattress Topper' Rs 3,399 ↓ Rs 3,229"
   }
 ]
