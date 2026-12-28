@@ -1,5 +1,365 @@
 [
   {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'SoftTouch Memory Foam Pillow' Rs 899 ↑ Rs 999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Contour SoftTouch Memory Foam Pillow' Rs 989 ↑ Rs 1,099"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'100% Cotton Sateen Fitted Sheet Set' Rs 1,439 ↑ Rs 1,599"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Ultima Memory Foam Mattress' Rs 12,599 ↑ Rs 13,299"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Ultima Natural Latex Mattress' Rs 17,399 ↑ Rs 18,399"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Memory Foam Mattress Topper' Rs 3,229 ↑ Rs 3,595"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Microfiber Mattress Topper' Rs 3,999 ↑ Rs 4,449"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Mattress Protector' Rs 609 ↑ Rs 679"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Cuddle Pillow' Rs 1,619 ↑ Rs 1,799"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Marshmallow Pillow' Rs 1,529 ↑ Rs 1,699"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Cloud Pillow' Rs 899 ↑ Rs 999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Natural Latex Pillow' Rs 2,089 ↑ Rs 2,330"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Contour Natural Latex Pillow' Rs 2,159 ↑ Rs 2,399"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'CoolTEC Memory Foam Pillow' Rs 2,069 ↑ Rs 2,299"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Contour CoolTEC Memory Foam Pillow' Rs 1,799 ↑ Rs 1,999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Travel Neck Pillow' Rs 899 ↑ Rs 999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Dog Bed Orthopedic' Rs 1,889 ↑ Rs 2,099"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'100% Cotton Percale Fitted Sheet Set' Rs 999 ↑ Rs 1,121"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'300 TC Sateen Duvet Cover' Rs 2,159 ↑ Rs 2,399"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Jersey Duvet Cover' Rs 1,709 ↑ Rs 1,899"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Summer Luxe Comforter' Rs 3,189 ↑ Rs 3,549"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Weighted Blanket' Rs 4,409 ↑ Rs 4,899"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'All Season Reversible Comforter' Rs 1,529 ↑ Rs 1,699"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Muslin Throw' Rs 2,609 ↑ Rs 2,899"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Knitted Throw' Rs 2,429 ↑ Rs 2,699"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Knitted Jersey Fitted Sheet Set' Rs 1,119 ↑ Rs 1,249"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Memory Foam Slim Pillow' Rs 899 ↑ Rs 999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'200 TC Percale Pillow Cases' Rs 479 ↑ Rs 494"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Winter Luxe Comforter' Rs 3,539 ↑ Rs 3,939"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Summer Comforter' Rs 1,439 ↑ Rs 1,599"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'300 TC Sateen Pillow Cases' Rs 719 ↑ Rs 809"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Satin Pillow Cases' Rs 639 ↑ Rs 799"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Jersey Pillow Cases' Rs 449 ↑ Rs 499"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Enso Recliner' Rs 28,799 ↑ Rs 30,359"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Seika Recliner' Rs 20,899 ↑ Rs 21,999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'2 Inch Memory Foam Mattress Topper' Rs 4,319 ↑ Rs 4,799"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Tri Fold Mattress' Rs 4,859 ↑ Rs 5,399"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Wedge Pillow' Rs 1,599 ↑ Rs 1,999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Lumbar Seat Cushion' Rs 719 ↑ Rs 899"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Slim Back Cushion' Rs 1,119 ↑ Rs 1,399"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Pro Neck pillow' Rs 1,119 ↑ Rs 1,399"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Pro Seat Cushion' Rs 1,519 ↑ Rs 1,899"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Pro Back Cushion' Rs 1,199 ↑ Rs 1,499"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Slim Seat Cushion' Rs 1,199 ↑ Rs 1,499"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'The Latex Ortho' Rs 7,299 ↑ Rs 7,699"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Car Neck Pillow' Rs 719 ↑ Rs 899"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Natural Latex Mattress Topper' Rs 6,499 ↑ Rs 7,224"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Original Mattress' Rs 5,999 ↑ Rs 6,549"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Quilted Mattress Protector' Rs 889 ↑ Rs 989"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Pet Mat' Rs 899 ↑ Rs 1,124"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Noa Recliner' Rs 17,099 ↑ Rs 17,999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Buttery Soft Microfiber Flat Sheet Set' Rs 899 ↑ Rs 999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Lycra Mattress Protector' Rs 719 ↑ Rs 799"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'100% Cotton Percale Flat Sheet Set' Rs 1,529 ↑ Rs 1,699"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Carbon Mattress' Rs 4,549 ↑ Rs 6,499"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Kairo Recliner' Rs 18,999 ↑ Rs 19,999"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Bamboo Mattress Protector' Rs 2,399 ↑ Rs 2,499"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Flexi Pillow' Rs 999 ↑ Rs 1,099"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'All Weather Comforter' Rs 1,499 ↑ Rs 1,599"
+  },
+  {
+    "date": "2026-12-28",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Bamboo Mattress Protector  - Custom' Rs 2,099 ↑ Rs 2,199"
+  },
+  {
     "date": "2026-12-26",
     "brand": "tsc",
     "type": "offer",
@@ -2038,365 +2398,5 @@
     "brand": "sleepyhead",
     "type": "price",
     "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White' Rs 6,859 ↑ Rs 7,619"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - White' Rs 4,979 ↑ Rs 5,529"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "duroflex",
-    "type": "offer",
-    "text": "headline offer now 28% off"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "duroflex",
-    "type": "price",
-    "text": "'LiveIn  Memory Foam Mattress' Rs 7,689 ↑ Rs 8,539"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "duroflex",
-    "type": "price",
-    "text": "'LiveIn Bounce Pocket Spring Mattress' Rs 7,959 ↑ Rs 8,839"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "duroflex",
-    "type": "price",
-    "text": "'LiveIn 2 in 1 Dual Sided Roll Pack Mattress' Rs 5,889 ↑ Rs 6,539"
-  },
-  {
-    "date": "2026-12-07",
-    "brand": "duroflex",
-    "type": "offer",
-    "text": "headline offer now 5% off"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep' Rs 16,799 ↓ Rs 15,119"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep' Rs 13,829 ↓ Rs 12,449"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey' Rs 5,529 ↓ Rs 4,979"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey' Rs 7,619 ↓ Rs 6,859"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Ivory White' Rs 8,939 ↓ Rs 8,049"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Pearl White' Rs 8,929 ↓ Rs 8,039"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey' Rs 8,939 ↓ Rs 8,049"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Ivory White' Rs 8,929 ↓ Rs 8,039"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White' Rs 7,619 ↓ Rs 6,859"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - White' Rs 5,529 ↓ Rs 4,979"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "duroflex",
-    "type": "offer",
-    "text": "headline offer now 10% off"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "duroflex",
-    "type": "price",
-    "text": "'LiveIn  Memory Foam Mattress' Rs 8,539 ↓ Rs 7,689"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "duroflex",
-    "type": "price",
-    "text": "'LiveIn Bounce Pocket Spring Mattress' Rs 8,839 ↓ Rs 7,959"
-  },
-  {
-    "date": "2026-12-05",
-    "brand": "duroflex",
-    "type": "price",
-    "text": "'LiveIn 2 in 1 Dual Sided Roll Pack Mattress' Rs 6,539 ↓ Rs 5,889"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "offer",
-    "text": "headline offer now 19% off"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Hybrid Latex Mattress' Rs 10,099 ↓ Rs 9,594"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'SoftTouch Memory Foam Pillow' Rs 999 ↓ Rs 989"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour SoftTouch Memory Foam Pillow' Rs 1,099 ↓ Rs 989"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dog Bed' Rs 1,899 ↓ Rs 1,804"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Memory Foam Mattress Topper' Rs 3,595 ↓ Rs 3,415"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Microfiber Mattress Topper' Rs 4,449 ↓ Rs 4,227"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Baby Mattress' Rs 2,699 ↓ Rs 2,564"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Mattress Protector' Rs 679 ↓ Rs 645"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Cuddle Pillow' Rs 1,799 ↓ Rs 1,691"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Natural Latex Pillow' Rs 2,330 ↓ Rs 2,214"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour Natural Latex Pillow' Rs 2,399 ↓ Rs 2,279"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'CoolTEC Memory Foam Pillow' Rs 2,299 ↓ Rs 2,069"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour CoolTEC Memory Foam Pillow' Rs 1,999 ↓ Rs 1,799"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Travel Neck Pillow' Rs 999 ↓ Rs 949"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dog Bed Orthopedic' Rs 2,099 ↓ Rs 1,994"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Luxe Comforter' Rs 3,549 ↓ Rs 3,194"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Weighted Blanket' Rs 4,899 ↓ Rs 4,409"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'All Season Reversible Comforter' Rs 1,699 ↓ Rs 1,529"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Muslin Throw' Rs 2,899 ↓ Rs 2,754"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Knitted Throw' Rs 2,699 ↓ Rs 2,564"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'200 TC Percale Pillow Cases' Rs 494 ↓ Rs 485"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Winter Luxe Comforter' Rs 3,939 ↓ Rs 3,545"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Comforter' Rs 1,599 ↓ Rs 1,439"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'300 TC Sateen Pillow Cases' Rs 809 ↓ Rs 728"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Satin Pillow Cases' Rs 799 ↓ Rs 719"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Jersey Pillow Cases' Rs 499 ↓ Rs 449"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Enso Recliner' Rs 32,999 ↓ Rs 30,359"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Seika Recliner' Rs 21,999 ↓ Rs 20,239"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'2 Inch Memory Foam Mattress Topper' Rs 4,799 ↓ Rs 4,559"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Tri Fold Mattress' Rs 5,399 ↓ Rs 4,859"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Wedge Pillow' Rs 1,999 ↓ Rs 1,899"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lumbar Seat Cushion' Rs 899 ↓ Rs 854"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Slim Back Cushion' Rs 1,399 ↓ Rs 1,329"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Neck pillow' Rs 1,399 ↓ Rs 1,329"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Seat Cushion' Rs 1,899 ↓ Rs 1,804"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Back Cushion' Rs 1,499 ↓ Rs 1,424"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Slim Seat Cushion' Rs 1,499 ↓ Rs 1,424"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'The Founder's Mattress' Rs 30,199 ↓ Rs 28,610"
-  },
-  {
-    "date": "2026-12-04",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Car Neck Pillow' Rs 899 ↓ Rs 854"
   }
 ]
