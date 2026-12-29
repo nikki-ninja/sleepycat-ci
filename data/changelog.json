@@ -1,5 +1,149 @@
 [
   {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "offer",
+    "text": "headline offer now 10% off"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Hybrid Latex Mattress' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Cloud Mattress' Rs 15,299 ↑ Rs 16,199"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Katachi Bed' Rs 24,649 ↑ Rs 24,999"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Ohayo Bed' Rs 18,699 ↑ Rs 19,199"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'200 TC Percale Duvet Cover' Rs 1,610 ↑ Rs 1,799"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Winter Reversible Comforter' Rs 2,699 ↑ Rs 3,299"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'200 TC Percale Pillow Cases' Rs 494 ↑ Rs 539"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Seika Recliner' Rs 21,999 ↓ Rs 20,239"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Tri Fold Mattress' Rs 5,399 ↑ Rs 5,899"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'The Founder's Mattress' Rs 30,199 ↑ Rs 30,200"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Katachi Bed with Storage' Rs 39,999 ↓ Rs 31,999"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Ohayo Bed With Storage' Rs 33,999 ↓ Rs 29,999"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Katachi Bedside Table' Rs 6,999 ↑ Rs 7,999"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Pro Travel Neck Pillow' Rs 1,439 ↑ Rs 1,599"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Flexi Pillow' Rs 1,099 ↓ Rs 999"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'All Weather Comforter' Rs 1,599 ↓ Rs 1,499"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Ortho Cervical Pillow' Rs 2,199 ↑ Rs 2,299"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Luxe Royale Pillow' Rs 2,999 ↑ Rs 3,099"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "price",
+    "text": "'Smart Neck Massager Pillow' Rs 2,499 ↑ Rs 2,599"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho Royale SnowTec Mattress' at Rs 40,990"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho Royale SnowTec Mattress - Custom' at Rs 43,490"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Luxe Royale SnowTec Mattress' at Rs 40,990"
+  },
+  {
+    "date": "2026-12-29",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Luxe Royale SnowTec Mattress - Custom' at Rs 43,490"
+  },
+  {
     "date": "2026-12-28",
     "brand": "sleepycat",
     "type": "price",
@@ -2254,149 +2398,5 @@
     "brand": "flo",
     "type": "price",
     "text": "'Flo Float™ Mattress' Rs 9,655 ↓ Rs 9,353"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "flo",
-    "type": "price",
-    "text": "'Flo Wave™ Mattress' Rs 3,364 ↓ Rs 3,259"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "flo",
-    "type": "price",
-    "text": "'Flo Anti-Gravity™ Natural Latex Mattress' Rs 6,132 ↓ Rs 5,941"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'AeroPlus Adjustable Desk' Rs 18,999 ↓ Rs 17,999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'XGen Pro Gaming Chair' Rs 21,999 ↓ Rs 20,990"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Tranquo Massager Chair' Rs 22,999 ↓ Rs 21,999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Stylux Ergonomic Office Chair' Rs 16,999 ↓ Rs 15,001"
-  },
-  {
-    "date": "2026-12-10",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Natural Coir Mattress' Rs 4,031 ↓ Rs 3,830"
-  },
-  {
-    "date": "2026-12-10",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Spinel Ortho Foam Mattress' Rs 5,624 ↓ Rs 5,343"
-  },
-  {
-    "date": "2026-12-10",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Rutile Coir Mattress' Rs 6,056 ↓ Rs 5,797"
-  },
-  {
-    "date": "2026-12-10",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Dual Roll Pack' Rs 3,716 ↓ Rs 3,559"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - '100% Cotton Sateen Fitted Sheet Set' at Rs 1,599"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - '100% Cotton Percale Fitted Sheet Set' at Rs 1,121"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Knitted Jersey Fitted Sheet Set' at Rs 1,249"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Buttery Soft Microfiber Flat Sheet Set' at Rs 999"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - '100% Cotton Percale Flat Sheet Set' at Rs 1,699"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep' Rs 15,119 ↑ Rs 16,799"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Technic - 3 Zone 6D Hexagon Grid Mattress #FutureofSleep' Rs 12,449 ↑ Rs 13,829"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey' Rs 4,979 ↑ Rs 5,529"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey' Rs 6,859 ↑ Rs 7,619"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Ivory White' Rs 8,049 ↑ Rs 8,939"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Pearl White' Rs 8,039 ↑ Rs 8,929"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Laxe - Pincore Latex Mattress with BodyIQ Orthopedic Memory Foam - Grey' Rs 8,049 ↑ Rs 8,939"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Sense - BodyIQ Orthopedic Memory Foam Mattress with Cooling Tech - Ivory White' Rs 8,039 ↑ Rs 8,929"
-  },
-  {
-    "date": "2026-12-09",
-    "brand": "sleepyhead",
-    "type": "price",
-    "text": "'Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - White' Rs 6,859 ↑ Rs 7,619"
   }
 ]
