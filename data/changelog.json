@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-30",
+    "brand": "sleepyhead",
+    "type": "new-product",
+    "text": "new SKU live - 'Sleepy head Memory Foam Topper (Display)' at Rs 4,619"
+  },
+  {
     "date": "2026-12-29",
     "brand": "sleepycat",
     "type": "offer",
@@ -2392,11 +2398,5 @@
     "brand": "flo",
     "type": "price",
     "text": "'The Flo Mattress Ortho' Rs 4,765 ↓ Rs 4,616"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "flo",
-    "type": "price",
-    "text": "'Flo Float™ Mattress' Rs 9,655 ↓ Rs 9,353"
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T10:37:49.712371Z",
-  "date": "2026-12-29",
+  "generated": "2026-12-30T10:26:29.234556Z",
+  "date": "2026-12-30",
   "brands": {
     "tsc": {
       "platform": "shopify",
@@ -631,6 +631,7 @@
     "sleepyhead": {
       "platform": "shopify",
       "products": {
+        "Sleepy head Memory Foam Topper (Display)": 4619,
         "Sense Ortho Ultra Mattress - Pearl White": 9692,
         "Lyft - Height Adjustable Table (White Base and Oak Top) With Spin - Office Chair (Cement Grey)": 14999,
         "Lyft - Height Adjustable Table (White Base and Oak Top) With Spin - Office Chair (Jet Black)": 14999,
@@ -943,7 +944,7 @@
         "Technic Hybrid - 3 Zone 6D Hexagon Grid Mattress with 3 Zone Pocket Springs #FutureofSleep": 16799
       },
       "on_sale": true,
-      "count": 310,
+      "count": 311,
       "offer": 24,
       "signals": {
         "quiz": true,
