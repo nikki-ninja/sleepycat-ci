@@ -1,5 +1,1121 @@
 [
   {
+    "date": "2026-12-31",
+    "brand": "sleepycat",
+    "type": "price",
+    "text": "'Pro Travel Neck Pillow' Rs 1,599 ↓ Rs 1,598"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX7- Swivel Rocker Recliner (Egyptian Brown, One Seater)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX7- Swivel Rocker Recliner (Irish Green, One Seater)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX7- Swivel Rocker Recliner (Iceland Grey, One Seater)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX7 - Motorized Fabric recliner (Iceland Grey, One Seater)' Rs 26,899 ↑ Rs 28,239"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX7 - Motorized Fabric recliner (Berry Blue, One Seater)' Rs 26,899 ↑ Rs 28,239"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX7 - Motorized Fabric Recliner (Egyptian Brown, One Seater)' Rs 26,899 ↑ Rs 28,239"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX6 - Single Seater Fabric Recliner (Berry Blue)' Rs 18,499 ↑ Rs 19,419"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX6 - Single Seater Fabric Recliner (Sesame Grey)' Rs 18,499 ↑ Rs 19,419"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink)' Rs 18,499 ↑ Rs 19,419"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX6 - Single Seater Suede Fabric Recliner (Basil Green)' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX6 - Single Seater Suede Fabric Recliner (Mocha Brown)' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 - Plush Leatherette (Glossy Black, One Seater)' Rs 15,499 ↑ Rs 16,269"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 - Plush Leatherette (Cedar Wood Brown, One Seater)' Rs 15,499 ↑ Rs 16,269"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 - Fabric (Cocoa Brown, One Seater)' Rs 15,499 ↑ Rs 16,269"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 - Fabric (Mocha Brown, One Seater)' Rs 15,499 ↑ Rs 16,269"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Berry Blue' Rs 26,899 ↑ Rs 28,239"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Lilly Pink' Rs 26,899 ↑ Rs 28,239"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Oyster Grey' Rs 26,899 ↑ Rs 28,239"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 2 Seater Lounger Sofa with Adjustable Backrest - Avocado Green' Rs 26,899 ↑ Rs 28,239"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Avocado Green' Rs 33,599 ↑ Rs 35,279"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Berry Blue' Rs 33,599 ↑ Rs 35,279"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Lilly Pink' Rs 33,599 ↑ Rs 35,279"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Tilt - 3 Seater Lounger Sofa with Adjustable Backrest - Oyster Grey' Rs 33,599 ↑ Rs 35,279"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 1 Seater Sofa (Fabric, Avocado Green)' Rs 11,199 ↑ Rs 11,759"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 1 Seater Sofa (Fabric, Berry Blue)' Rs 11,199 ↑ Rs 11,759"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 1 Seater Sofa (Fabric, Coco Brown)' Rs 11,199 ↑ Rs 11,759"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 1 Seater Sofa (Fabric, Sesame Grey)' Rs 11,199 ↑ Rs 11,759"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 2 Seater Sofa (Fabric, Avocado Green)' Rs 16,799 ↑ Rs 17,639"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 2 Seater Sofa (Fabric, Berry Blue)' Rs 16,799 ↑ Rs 17,639"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 2 Seater Sofa (Fabric, Coco Brown)' Rs 16,799 ↑ Rs 17,639"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 2 Seater Sofa (Fabric, Sesame Grey)' Rs 16,799 ↑ Rs 17,639"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 2 Seater Sofa (Fabric, Copper Brown)' Rs 13,499 ↑ Rs 14,169"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 2 Seater Sofa (Fabric, Graphite Grey)' Rs 13,499 ↑ Rs 14,169"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 2 Seater Sofa (Fabric, Lava Orange)' Rs 13,499 ↑ Rs 14,169"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 2 Seater Sofa (Fabric, Sapling Green)' Rs 13,499 ↑ Rs 14,169"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 3 Seater Sofa (Fabric, Copper Brown)' Rs 17,999 ↑ Rs 18,899"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 3 Seater Sofa (Fabric, Graphite Grey)' Rs 17,999 ↑ Rs 18,899"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 3 Seater Sofa (Fabric, Lava Orange)' Rs 17,999 ↑ Rs 18,899"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Kiki - 3 Seater Sofa (Fabric, Sapling Green)' Rs 17,999 ↑ Rs 18,899"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa BITE - 3 Seater (Fabric, Arrowwood Yellow)' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa BITE - 3 Seater (Fabric, Firedbrick Red)' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa BITE - 3 Seater (Fabric, Gunmetal Grey)' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa BITE - 2 Seater (Fabric, Arrowwood Yellow)' Rs 21,999 ↑ Rs 23,099"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa BITE - 2 Seater (Fabric, Firedbrick Red)' Rs 21,999 ↑ Rs 23,099"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa BITE - 2 Seater (Fabric, Gunmetal Grey)' Rs 21,999 ↑ Rs 23,099"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Teal Pop Blue)' Rs 16,000 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Teal Pop Blue)' Rs 25,000 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Teal Pop Blue)' Rs 33,000 ↑ Rs 34,649"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Lemon Zing Yellow)' Rs 16,000 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Lemon Zing Yellow)' Rs 25,000 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Lemon Zing Yellow)' Rs 33,000 ↑ Rs 34,649"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Pepper Crush Grey)' Rs 16,000 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Pepper Crush Grey)' Rs 25,000 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Pepper Crush Grey)' Rs 33,000 ↑ Rs 34,649"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Cocoa Rush Brown)' Rs 16,000 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Cocoa Rush Brown)' Rs 25,000 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Cocoa Rush Brown)' Rs 33,000 ↑ Rs 34,649"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bubbles - 3 Seater Sofa (Fabric, Flint Grey)' Rs 35,999 ↑ Rs 37,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bubbles - 3 Seater Sofa (Fabric, Canyon Rose)' Rs 35,999 ↑ Rs 37,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bubbles - 3 Seater Sofa (Fabric, Teal Blue)' Rs 35,999 ↑ Rs 37,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bubbles - 2 Seater Sofa (Fabric, Flint Grey)' Rs 26,999 ↑ Rs 28,349"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bubbles - 2 Seater Sofa (Fabric, Canyon Rose)' Rs 26,999 ↑ Rs 28,349"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bubbles - 2 Seater Sofa (Fabric, Teal Blue)' Rs 26,999 ↑ Rs 28,349"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 1 Seater Sofa (Fabric, Berry Blush Pink)' Rs 16,000 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 2 Seater Sofa (Fabric, Berry Blush Pink)' Rs 25,000 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Mojo - 3 Seater Sofa (Fabric, Berry Blush Pink)' Rs 33,000 ↑ Rs 34,649"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Ocean Blue)' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Ember Orange)' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Pebble Brown)' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Stone Grey)' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 1 Seater Sofa (Fabric, Copper Brown)' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Ocean Blue)' Rs 20,199 ↑ Rs 21,209"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Ember Orange)' Rs 20,199 ↑ Rs 21,209"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Pebble Brown)' Rs 20,199 ↑ Rs 21,209"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Stone Grey)' Rs 20,199 ↑ Rs 21,209"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 3 Seater Sofa (Fabric, Copper Brown)' Rs 20,199 ↑ Rs 21,209"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Ocean Blue)' Rs 14,599 ↑ Rs 15,329"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Ember Orange)' Rs 14,599 ↑ Rs 15,329"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Pebble Brown)' Rs 14,599 ↑ Rs 15,329"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Stone Grey)' Rs 14,599 ↑ Rs 15,329"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 2 Seater Sofa (Fabric, Copper Brown)' Rs 14,599 ↑ Rs 15,329"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 4 Seater Interchangeable L Shape Sofa Set (Fabric, Ocean Blue)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 4 Seater Interchangeable L Shape Sofa Set (Fabric, Ember Orange)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 4 Seater Interchangeable L Shape Sofa Set (Fabric, Pebbel Brown)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 4 Seater Interchangeable L Shape Sofa Set (Fabric, Stone Grey)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Bae - 4 Seater Interchangeable L Shape Sofa Set (Fabric, Copper Brown)' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater Sofa (Fabric, Avocado Green)' Rs 22,399 ↑ Rs 23,519"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Napster Sofa Cum Bed 3 seater (Fabric, Graphite Grey)' Rs 9,999 ↑ Rs 10,499"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Napster Sofa Cum Bed 3 seater (Fabric, Indigo Blue)' Rs 9,999 ↑ Rs 10,499"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater RHS L Shape Sofa Set (Fabric, Berry Blue)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater Sofa (Fabric, Sesame Grey)' Rs 22,399 ↑ Rs 23,519"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater LHS L Shape Sofa Set (Fabric, Berry Blue)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater RHS L Shape Sofa Set (Fabric, Sesame Grey)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo Ottoman (Fabric, Avocado Green)' Rs 5,599 ↑ Rs 5,879"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater Sofa (Fabric, Berry Blue)' Rs 22,399 ↑ Rs 23,519"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater LHS L Shape Sofa Set (Fabric, Sesame Grey)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo Ottoman (Fabric, Coco Brown)' Rs 5,599 ↑ Rs 5,879"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater RHS L Shape Sofa Set (Fabric, Coco Brown)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo Ottoman (Fabric, Berry Blue)' Rs 5,599 ↑ Rs 5,879"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater LHS L Shape Sofa Set (Fabric, Coco Brown)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater RHS L Shape Sofa Set (Fabric, Avocado Green)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo Ottoman (Fabric, Sesame Grey)' Rs 5,599 ↑ Rs 5,879"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater Sofa (Fabric, Coco Brown)' Rs 22,399 ↑ Rs 23,519"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Yolo - 3 Seater LHS L Shape Sofa Set (Fabric, Avocado Green)' Rs 36,999 ↑ Rs 38,849"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 Ultra - One Seater (Brush Brown)' Rs 15,999 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 Ultra - One Seater (Monument Grey)' Rs 15,999 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 Ultra - One Seater (Classic Blue)' Rs 15,999 ↑ Rs 16,799"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Recliner RX5 - Fabric (Grey, One Seater)' Rs 15,499 ↑ Rs 16,269"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip - 3 Seater Sofa (Fabric, Sandstone Beige)' Rs 18,499 ↑ Rs 19,419"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip - 2 Seater Sofa (Fabric, Sandstone Beige)' Rs 14,799 ↑ Rs 15,539"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip - 1 Seater Sofa (Fabric, Sandstone Beige)' Rs 10,399 ↑ Rs 10,919"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip - 3 Seater Sofa (Fabric, Pine Green)' Rs 18,499 ↑ Rs 19,419"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip - 2 Seater Sofa (Fabric, Pine Green)' Rs 14,799 ↑ Rs 15,539"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip - 1 Seater Sofa (Fabric, Pine Green)' Rs 10,399 ↑ Rs 10,919"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip Pro - 3 Seater Sofa (Fabric, Coco Brown)' Rs 19,499 ↑ Rs 20,469"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip Pro - 2 Seater Sofa (Fabric, Coco Brown)' Rs 15,799 ↑ Rs 16,589"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip Pro - 1 Seater Sofa (Fabric, Coco Brown)' Rs 11,399 ↑ Rs 11,969"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip Pro - 3 Seater Sofa (Fabric, Charcoal Grey)' Rs 19,499 ↑ Rs 20,469"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip Pro - 2 Seater Sofa (Fabric, Charcoal Grey)' Rs 15,799 ↑ Rs 16,589"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "sleepyhead",
+    "type": "price",
+    "text": "'Sofa Drip Pro - 1 Seater Sofa (Fabric, Charcoal Grey)' Rs 11,399 ↑ Rs 11,969"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "emma",
+    "type": "price",
+    "text": "'Original Combo' Rs 14,897 ↑ Rs 18,497"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Beige Fabric Recliner' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Brown Fabric Recliner' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Grey Fabric Recliner' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon - Rocking & Rotating Single Seater Fabric Recliner in Graphite Grey Colour' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon - Rocking & Rotating Single Seater Fabric Recliner in Plaster Brown Colour' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Sap Green Fabric Recliner' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Dark Brown Fabric Recliner' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Beige Fabric Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Brown Fabric Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Saddle Brown Fabric Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Sap Green Fabric Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Grey Fabric Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Midnight Blue Suede Recliner' Rs 19,599 ↑ Rs 20,579"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Desert Orange Suede Recliner' Rs 19,599 ↑ Rs 20,579"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Twin Iconic Beige Fabric Recliner 2 Seater' Rs 45,199 ↑ Rs 47,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Twin Plaster Brown Fabric Recliner 2 Seater' Rs 45,199 ↑ Rs 47,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Twin Saddle Brown Fabric Recliner 2 Seater' Rs 45,199 ↑ Rs 47,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Twin Graphite Grey Fabric Recliner 2 Seater' Rs 45,199 ↑ Rs 47,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Twin Sap Green Fabric Recliner 2 Seater' Rs 45,199 ↑ Rs 47,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Rocking & Rotating Crimson Red Single Seater Suede Fabric Recliner' Rs 25,199 ↑ Rs 26,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Rocking & Rotating Desert Orange Single Seater Suede Fabric Recliner' Rs 25,199 ↑ Rs 26,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Rocking & Rotating Midnight Blue Single Seater Suede Fabric Recliner' Rs 25,199 ↑ Rs 26,459"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon - Rocking & Rotating Single Seater Fabric Recliner In Dark Brown Colour' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon - Rocking & Rotating Single Seater Fabric Recliner In Green Colour' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon - Rocking & Rotating Single Seater Fabric Recliner In Pink Colour' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Pink Fabric Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Pink Fabric Recliner' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Blue Fabric Recliner' Rs 18,999 ↑ Rs 19,949"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Midnight Blue Suede Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Crimson Red Suede Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Motorized Electric Powered Desert Orange Suede Recliner' Rs 27,999 ↑ Rs 29,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon E Twin Motorized Graphite Grey Recliner' Rs 67,255 ↑ Rs 70,619"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon E Twin Motorized Sap Green Recliner' Rs 67,255 ↑ Rs 70,619"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon E Twin Motorized Iconic Beige Recliner' Rs 67,255 ↑ Rs 70,619"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon E Twin Motorized Plaster Brown Recliner' Rs 67,255 ↑ Rs 70,619"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon E Twin Motorized Saddle Brown Recliner' Rs 67,255 ↑ Rs 70,619"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Crimson Red Suede Recliner' Rs 19,599 ↑ Rs 20,579"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon - Rocking & Rotating Single Seater Fabric Recliner in Twilight Blue Colour' Rs 24,699 ↑ Rs 25,929"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Posture Pro Rocking & Rotating Single Seater Fabric Recliner, Grey, Motorized' Rs 35,625 ↑ Rs 37,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Posture Pro Rocking & Rotating Single Seater Fabric Recliner, Brown, Motorized' Rs 35,625 ↑ Rs 37,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Posture Pro Rocking & Rotating Single Seater Premium Leatherette Recliner, Tan, Motorized' Rs 35,625 ↑ Rs 37,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Posture Pro Rocking & Rotating Single Seater Premium Leatherette Recliner, Beige, Motorized' Rs 35,625 ↑ Rs 37,399"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Brown Fabric 1 seater sofa' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Blue Fabric 1 seater sofa' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Green Fabric 1 seater sofa' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Grey Fabric 1 seater sofa' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Beige Fabric 1 seater sofa' Rs 10,099 ↑ Rs 10,599"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Brown Fabric 2 seater sofa' Rs 14,999 ↑ Rs 15,749"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Blue Fabric 2 seater sofa' Rs 14,999 ↑ Rs 15,749"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Green Fabric 2 seater sofa' Rs 14,999 ↑ Rs 15,749"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Grey Fabric 2 seater sofa' Rs 14,999 ↑ Rs 15,749"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Beige Fabric 2 seater sofa' Rs 14,999 ↑ Rs 15,749"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Blue Fabric 3 seater sofa' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Green Fabric 3 seater sofa' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Grey Fabric 3 seater sofa' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Beige Fabric 3 seater sofa' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Ease Plus Brown Fabric 3 seater sofa' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Grande Brown Fabric Recliner - Manual' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Grande Grey Fabric Recliner - Manual' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Grande Teal Fabric Recliner - Manual' Rs 19,999 ↑ Rs 20,999"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Grande Brown Fabric Recliner - Rock, Rotate & Recline' Rs 24,999 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Grande Grey Fabric Recliner - Rock, Rotate & Recline' Rs 24,999 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "duroflex",
+    "type": "price",
+    "text": "'Avalon Grande Teal Fabric Recliner - Rock, Rotate & Recline' Rs 24,999 ↑ Rs 26,249"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho SnowTec Cooling Technology - Custom' at Rs 17,990"
+  },
+  {
     "date": "2026-12-30",
     "brand": "sleepyhead",
     "type": "new-product",
@@ -1282,1121 +2398,5 @@
     "brand": "sleepycat",
     "type": "ux",
     "text": "added homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "offer",
-    "text": "headline offer now 15% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Katachi Bedside Table' at Rs 6,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Carbon Mattress' at Rs 6,499"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Kairo Recliner' at Rs 19,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Tote Bag' at Rs 199"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Pro Travel Neck Pillow' at Rs 1,439"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "added homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "added homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "added homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "offer",
-    "text": "headline offer now 70% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "new-product",
-    "text": "new SKU live - '2\" Memory Foam Gel Mattress Topper' at Rs 2,928"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "new-product",
-    "text": "new SKU live - 'Micro Fibre Sleeping Pillow' at Rs 811"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "new-product",
-    "text": "new SKU live - 'Dual Comfort Reversible Mattress' at Rs 4,020"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "new-product",
-    "text": "new SKU live - 'Tri Folding Mattress' at Rs 4,015"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "springtek",
-    "type": "new-product",
-    "text": "new SKU live - 'Springtek Joy Solid Wood High Chair for Baby Toddler, Foldable Wooden Highchair' at Rs 7,026"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "added homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "added homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "added homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "offer",
-    "text": "headline offer now 25% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'OrthoMagic Essential Mattress' at Rs 16,831"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'OrthoMagic Elite' at Rs 28,403"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'OrthoMagic Premium  Mattress' at Rs 23,354"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Duorest Latex' at Rs 12,119"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Element Bedsheet King' at Rs 400"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "added homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "added homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "added homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "offer",
-    "text": "headline offer now 24% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "new-product",
-    "text": "new SKU live - 'Lyft - Height Adjustable Table (Black Base and Walnut Top) With Spin - Office Chair (Jet Black)' at Rs 14,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "new-product",
-    "text": "new SKU live - 'Lyft - Height Adjustable Table (Black Base and Walnut Top) With Spin - Office Chair (Cement Grey)' at Rs 14,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "new-product",
-    "text": "new SKU live - 'Lyft - Height Adjustable Table (White Base and Oak Top) With Spin - Office Chair (Jet Black)' at Rs 14,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "new-product",
-    "text": "new SKU live - 'Lyft - Height Adjustable Table (White Base and Oak Top) With Spin - Office Chair (Cement Grey)' at Rs 14,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepyhead",
-    "type": "new-product",
-    "text": "new SKU live - 'Sense Ortho Ultra Mattress - Pearl White' at Rs 9,692"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "ux",
-    "text": "added homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "ux",
-    "text": "added homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "ux",
-    "text": "added homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "ux",
-    "text": "added homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "offer",
-    "text": "headline offer now 40% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Emma Mattress Protector - Bundle' at Rs 1,349"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Original Combo' at Rs 14,897"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Eden Combo' at Rs 32,588"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Performance Combo' at Rs 26,497"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "emma",
-    "type": "new-product",
-    "text": "new SKU live - 'Set of 2 Hybrid Pillow - Bundle' at Rs 3,249"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "added homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "added homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "added homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "added homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "offer",
-    "text": "headline offer now 28% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Yam Yellow Fabric 2 Seater Sofa' at Rs 41,299"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Oatmeal Beige Fabric 3 Seater Sofa' at Rs 47,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Steel Grey Fabric 3 Seater Sofa' at Rs 47,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'Pebble Yam Yellow Fabric 3 Seater Sofa' at Rs 47,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "duroflex",
-    "type": "new-product",
-    "text": "new SKU live - 'COCO-Prana Custom Size' at Rs 80,575"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "ux",
-    "text": "added homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "ux",
-    "text": "added homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "offer",
-    "text": "headline offer now 40% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "new-product",
-    "text": "new SKU live - 'Flo Wave™ Mattress' at Rs 3,259"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "new-product",
-    "text": "new SKU live - 'Flo Anti-Gravity™ Natural Latex Mattress' at Rs 5,941"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "new-product",
-    "text": "new SKU live - 'Back Support Cushion' at Rs 1,279"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "new-product",
-    "text": "new SKU live - 'Ergonomic Seat Cushion' at Rs 1,599"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "flo",
-    "type": "new-product",
-    "text": "new SKU live - '360° Neck Support Pillow' at Rs 863"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "added homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "added homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "added homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "added homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "offer",
-    "text": "headline offer now 40% off"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "new-product",
-    "text": "new SKU live - 'Luxe Motorised Recliner Sofa (PowerLift)' at Rs 49,990"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "new-product",
-    "text": "new SKU live - 'Smart Ortho Hybrid Snowtec Mattress' at Rs 28,290"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "new-product",
-    "text": "new SKU live - 'Smart Ortho Hybrid Snowtec Mattress - Custom' at Rs 29,690"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "new-product",
-    "text": "new SKU live - 'Smart Electric Blanket' at Rs 5,999"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "tsc",
-    "type": "new-product",
-    "text": "new SKU live - 'Elev8 Smart Recliner Storage Bed with Italia Frame' at Rs 117,499"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "removed homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "removed homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "removed homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "removed homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "removed homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepycat",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "removed homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "removed homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "springtek",
-    "type": "ux",
-    "text": "removed homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "springtek",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "removed homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "removed homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "removed homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "kurlon",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "kurlon",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "removed homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "removed homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepyhead",
-    "type": "ux",
-    "text": "removed homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "sleepyhead",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "emma",
-    "type": "ux",
-    "text": "removed homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "emma",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "emma",
-    "type": "ux",
-    "text": "removed homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "emma",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "emma",
-    "type": "ux",
-    "text": "removed homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "emma",
-    "type": "ux",
-    "text": "removed homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "emma",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "removed homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "removed homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "removed homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "removed homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "duroflex",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "flo",
-    "type": "ux",
-    "text": "removed homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "flo",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "flo",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "flo",
-    "type": "ux",
-    "text": "removed homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "flo",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "removed homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "removed homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "removed homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "removed homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "removed homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "tsc",
-    "type": "ux",
-    "text": "removed homepage 'quiz' signal"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "tsc",
-    "type": "sale",
-    "text": "site-wide sale OFF"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "offer",
-    "text": "headline offer now 15% off"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Hybrid Latex Mattress' Rs 9,594 ↑ Rs 10,099"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dog Bed' Rs 1,804 ↑ Rs 1,899"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Memory Foam Mattress Topper' Rs 3,415 ↑ Rs 3,595"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Microfiber Mattress Topper' Rs 4,227 ↑ Rs 4,449"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Baby Mattress' Rs 2,564 ↑ Rs 2,699"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Mattress Protector' Rs 645 ↑ Rs 679"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Travel Neck Pillow' Rs 949 ↑ Rs 999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dog Bed Orthopedic' Rs 1,994 ↑ Rs 2,099"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Luxe Comforter' Rs 3,194 ↑ Rs 3,549"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Weighted Blanket' Rs 4,409 ↑ Rs 4,899"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'All Season Reversible Comforter' Rs 1,529 ↑ Rs 1,699"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Muslin Throw' Rs 2,754 ↑ Rs 2,899"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Knitted Throw' Rs 2,564 ↑ Rs 2,699"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'200 TC Percale Pillow Cases' Rs 485 ↑ Rs 494"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Winter Luxe Comforter' Rs 3,545 ↑ Rs 3,939"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Comforter' Rs 1,439 ↑ Rs 1,599"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'300 TC Sateen Pillow Cases' Rs 728 ↑ Rs 809"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Satin Pillow Cases' Rs 719 ↑ Rs 799"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Jersey Pillow Cases' Rs 449 ↑ Rs 499"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'2 Inch Memory Foam Mattress Topper' Rs 4,559 ↑ Rs 4,799"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Tri Fold Mattress' Rs 4,859 ↑ Rs 5,399"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Wedge Pillow' Rs 1,899 ↑ Rs 1,999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lumbar Seat Cushion' Rs 854 ↑ Rs 899"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Slim Back Cushion' Rs 1,329 ↑ Rs 1,399"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Neck pillow' Rs 1,329 ↑ Rs 1,399"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Seat Cushion' Rs 1,804 ↑ Rs 1,899"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Back Cushion' Rs 1,424 ↑ Rs 1,499"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Slim Seat Cushion' Rs 1,424 ↑ Rs 1,499"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'The Founder's Mattress' Rs 28,610 ↑ Rs 30,199"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Car Neck Pillow' Rs 854 ↑ Rs 899"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Aeroflow Mattress Topper' Rs 3,229 ↑ Rs 3,399"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Natural Latex Mattress Topper' Rs 6,863 ↑ Rs 7,224"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Original Mattress' Rs 6,025 ↑ Rs 6,549"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Baby Natural Latex Mattress' Rs 5,984 ↑ Rs 6,299"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Quilted Mattress Protector' Rs 940 ↑ Rs 989"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pet Mat' Rs 1,068 ↑ Rs 1,124"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Noa Recliner' Rs 16,559 ↑ Rs 17,999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lycra Mattress Protector' Rs 759 ↑ Rs 799"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Carbon Mattress' Rs 5,004 ↑ Rs 6,499"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Kairo Recliner' Rs 18,399 ↑ Rs 19,999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Memory Foam Cooling Pillow' at Rs 2,299"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Memory Foam Cooling Cervical Pillow' at Rs 1,999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Microfiber Slim Sleeping Pillow' at Rs 949"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Memory Foam Slim Sleeping Pillow' at Rs 999"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Microfiber Grid Sleeping Pillow' at Rs 2,599"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Pure Coir Mattress' Rs 6,837 ↑ Rs 7,385"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "flo",
-    "type": "price",
-    "text": "'The Flo Mattress Ergo' Rs 5,063 ↓ Rs 4,914"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "flo",
-    "type": "price",
-    "text": "'The Flo Mattress Ortho' Rs 4,765 ↓ Rs 4,616"
   }
 ]
