@@ -1,5 +1,317 @@
 [
   {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepycat",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "springtek",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "kurlon",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "sleepyhead",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "emma",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "emma",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "duroflex",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "flo",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "flo",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "removed homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-01",
+    "brand": "tsc",
+    "type": "sale",
+    "text": "site-wide sale OFF"
+  },
+  {
     "date": "2026-12-31",
     "brand": "sleepycat",
     "type": "price",
@@ -2086,317 +2398,5 @@
     "brand": "sleepycat",
     "type": "price",
     "text": "'Original Mattress' Rs 6,549 ↓ Rs 5,999"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Quilted Mattress Protector' Rs 989 ↓ Rs 889"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pet Mat' Rs 1,124 ↓ Rs 899"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Noa Recliner' Rs 17,999 ↓ Rs 17,099"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Buttery Soft Microfiber Flat Sheet Set' Rs 999 ↓ Rs 899"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lycra Mattress Protector' Rs 799 ↓ Rs 719"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'100% Cotton Percale Flat Sheet Set' Rs 1,699 ↓ Rs 1,529"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Carbon Mattress' Rs 6,499 ↓ Rs 4,549"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Kairo Recliner' Rs 19,999 ↓ Rs 18,999"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Mattress' Rs 14,590 ↓ Rs 13,990"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Onyx Orthopedic Office Chair' Rs 11,499 ↓ Rs 10,999"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Mattress - Custom' Rs 16,490 ↓ Rs 15,890"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Pro Mattress' Rs 18,490 ↓ Rs 16,890"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Pro Mattress-Custom' Rs 19,590 ↓ Rs 17,890"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho SnowTec Cooling Technology' Rs 17,590 ↓ Rs 16,990"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho SnowTec Cooling Technology-Custom' Rs 18,690 ↓ Rs 17,990"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'The Sleep Company Luxe Motorised Recliner Sofa' Rs 32,499 ↓ Rs 29,990"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'AeroPlus Adjustable Desk' Rs 18,999 ↓ Rs 17,999"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Pro SnowTec Cooling Technology' Rs 21,490 ↓ Rs 19,890"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Pro SnowTec Cooling Technology - Custom' Rs 22,790 ↓ Rs 20,990"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Pro SnowTec Mattress - Custom' Rs 22,790 ↓ Rs 20,990"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Pro SnowTec Mattress' Rs 21,490 ↓ Rs 19,890"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Pro Mattress - Custom' Rs 19,590 ↓ Rs 17,890"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Pro Mattress' Rs 18,490 ↓ Rs 16,890"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'XGen Pro Gaming Chair' Rs 21,999 ↓ Rs 20,990"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Tranquo Massager Chair' Rs 22,999 ↓ Rs 21,999"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Stylux Ergonomic Office Chair' Rs 16,999 ↓ Rs 15,001"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Luxe Grande Recliner Sofa' Rs 40,999 ↓ Rs 32,999"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Brooklyn Recliner Sofa' Rs 129,999 ↓ Rs 116,999"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Toronto Recliner Sofa' Rs 102,999 ↓ Rs 94,999"
-  },
-  {
-    "date": "2026-12-18",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Valencia Recliner Sofa' Rs 106,999 ↓ Rs 99,999"
-  },
-  {
-    "date": "2026-12-16",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Hybrid Pillow' Rs 2,399 ↓ Rs 1,999"
-  },
-  {
-    "date": "2026-12-15",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Easy Star Eco Mattress' at Rs 3,643"
-  },
-  {
-    "date": "2026-12-15",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Aaram Eco Mattress' at Rs 3,449"
-  },
-  {
-    "date": "2026-12-15",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "added homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Seika Recliner' Rs 20,239 ↑ Rs 21,999"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'CoolTEC Memory Foam Pillow' at Rs 2,299"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Contour CoolTEC Memory Foam Pillow' at Rs 1,999"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Microfiber Slim Pillow' at Rs 949"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Memory Foam Slim Pillow' at Rs 999"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Grid Pillow' at Rs 2,599"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'AeroPlus Adjustable Desk' Rs 17,999 ↑ Rs 18,999"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'XGen Pro Gaming Chair' Rs 20,990 ↑ Rs 21,999"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Tranquo Massager Chair' Rs 21,999 ↑ Rs 22,999"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Stylux Ergonomic Office Chair' Rs 15,001 ↑ Rs 16,999"
-  },
-  {
-    "date": "2026-12-14",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Grand Elite Mattress' Rs 132,000 ↓ Rs 119,000"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "added homepage 'finance' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "added homepage 'store' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "added homepage 'whatsapp' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "added homepage 'reviews' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "added homepage 'trial' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "added homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "sleepycat",
-    "type": "ux",
-    "text": "added homepage 'quiz' signal"
   }
 ]
