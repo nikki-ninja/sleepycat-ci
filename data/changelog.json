@@ -1,5 +1,551 @@
 [
   {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "added homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "added homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "added homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "added homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "ux",
+    "text": "added homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "offer",
+    "text": "headline offer now 10% off"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Katachi Bedside Table' at Rs 7,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Carbon Mattress' at Rs 6,499"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Kairo Recliner' at Rs 19,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Tote Bag' at Rs 199"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepycat",
+    "type": "new-product",
+    "text": "new SKU live - 'Pro Travel Neck Pillow' at Rs 1,599"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "added homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "added homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "ux",
+    "text": "added homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "offer",
+    "text": "headline offer now 70% off"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "new-product",
+    "text": "new SKU live - '2\" Memory Foam Gel Mattress Topper' at Rs 2,928"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "new-product",
+    "text": "new SKU live - 'Micro Fibre Sleeping Pillow' at Rs 811"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "new-product",
+    "text": "new SKU live - 'Dual Comfort Reversible Mattress' at Rs 4,020"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "new-product",
+    "text": "new SKU live - 'Tri Folding Mattress' at Rs 4,015"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "springtek",
+    "type": "new-product",
+    "text": "new SKU live - 'Springtek Joy Solid Wood High Chair for Baby Toddler, Foldable Wooden Highchair' at Rs 7,026"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "added homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "added homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "added homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "offer",
+    "text": "headline offer now 25% off"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Cove Queen Non Storage Bed' at Rs 70,979"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Tarro Printed Recliner' at Rs 66,429"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Tarro Leatherette Recliner' at Rs 65,519"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'Meadow Storage Bed' at Rs 74,619"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "kurlon",
+    "type": "new-product",
+    "text": "new SKU live - 'New Ortho Coir Mattress' at Rs 15,301"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "added homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "added homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "ux",
+    "text": "added homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "offer",
+    "text": "headline offer now 24% off"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "new-product",
+    "text": "new SKU live - 'Lyft - Height Adjustable Table (Black Base and Walnut Top) With Spin - Office Chair (Cement Grey)' at Rs 14,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "new-product",
+    "text": "new SKU live - 'Lyft - Height Adjustable Table (White Base and Oak Top) With Spin - Office Chair (Jet Black)' at Rs 14,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "new-product",
+    "text": "new SKU live - 'Lyft - Height Adjustable Table (White Base and Oak Top) With Spin - Office Chair (Cement Grey)' at Rs 14,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "new-product",
+    "text": "new SKU live - 'Sense Ortho Ultra Mattress - Pearl White' at Rs 9,692"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "sleepyhead",
+    "type": "new-product",
+    "text": "new SKU live - 'Sleepy head Memory Foam Topper (Display)' at Rs 4,619"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "ux",
+    "text": "added homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "ux",
+    "text": "added homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "ux",
+    "text": "added homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "ux",
+    "text": "added homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "offer",
+    "text": "headline offer now 40% off"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Emma Mattress Protector - Bundle' at Rs 1,349"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Original Combo' at Rs 18,497"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Eden Combo' at Rs 32,588"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Performance Combo' at Rs 26,497"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "emma",
+    "type": "new-product",
+    "text": "new SKU live - 'Set of 2 Hybrid Pillow - Bundle' at Rs 3,249"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "added homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "added homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "added homepage 'reviews' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "ux",
+    "text": "added homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "offer",
+    "text": "headline offer now 3% off"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "new-product",
+    "text": "new SKU live - 'Pebble Oatmeal Beige Fabric 3 Seater Sofa' at Rs 47,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "new-product",
+    "text": "new SKU live - 'Pebble Steel Grey Fabric 3 Seater Sofa' at Rs 47,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "new-product",
+    "text": "new SKU live - 'Pebble Yam Yellow Fabric 3 Seater Sofa' at Rs 47,999"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "new-product",
+    "text": "new SKU live - 'COCO-Prana Custom Size' at Rs 80,575"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "duroflex",
+    "type": "new-product",
+    "text": "new SKU live - 'Utopia Grey Fabric 1 seater sofa' at Rs 11,559"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "ux",
+    "text": "added homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "ux",
+    "text": "added homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "offer",
+    "text": "headline offer now 40% off"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "new-product",
+    "text": "new SKU live - 'Flo Wave™ Mattress' at Rs 3,259"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "new-product",
+    "text": "new SKU live - 'Flo Anti-Gravity™ Natural Latex Mattress' at Rs 5,941"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "new-product",
+    "text": "new SKU live - 'Back Support Cushion' at Rs 1,279"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "new-product",
+    "text": "new SKU live - 'Ergonomic Seat Cushion' at Rs 1,599"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "flo",
+    "type": "new-product",
+    "text": "new SKU live - '360° Neck Support Pillow' at Rs 863"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "added homepage 'finance' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "added homepage 'store' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "added homepage 'whatsapp' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "added homepage 'trial' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "added homepage 'emi' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "ux",
+    "text": "added homepage 'quiz' signal"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Luxe Royale SnowTec Mattress - Custom' at Rs 43,490"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho New Mattress - Custom' at Rs 14,790"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho New SnowTec Cooling Technology - Custom' at Rs 17,990"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho New Mattress' at Rs 13,990"
+  },
+  {
+    "date": "2027-01-02",
+    "brand": "tsc",
+    "type": "new-product",
+    "text": "new SKU live - 'Smart Ortho New SnowTec Cooling Technology' at Rs 16,990"
+  },
+  {
     "date": "2027-01-01",
     "brand": "sleepycat",
     "type": "ux",
@@ -1852,551 +2398,5 @@
     "brand": "sleepycat",
     "type": "price",
     "text": "'Car Neck Pillow' Rs 719 ↑ Rs 899"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Natural Latex Mattress Topper' Rs 6,499 ↑ Rs 7,224"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Original Mattress' Rs 5,999 ↑ Rs 6,549"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Quilted Mattress Protector' Rs 889 ↑ Rs 989"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pet Mat' Rs 899 ↑ Rs 1,124"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Noa Recliner' Rs 17,099 ↑ Rs 17,999"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Buttery Soft Microfiber Flat Sheet Set' Rs 899 ↑ Rs 999"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lycra Mattress Protector' Rs 719 ↑ Rs 799"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'100% Cotton Percale Flat Sheet Set' Rs 1,529 ↑ Rs 1,699"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Carbon Mattress' Rs 4,549 ↑ Rs 6,499"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Kairo Recliner' Rs 18,999 ↑ Rs 19,999"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Bamboo Mattress Protector' Rs 2,399 ↑ Rs 2,499"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Luxe Flexi Pillow' Rs 999 ↑ Rs 1,099"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'All Weather Comforter' Rs 1,499 ↑ Rs 1,599"
-  },
-  {
-    "date": "2026-12-28",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Bamboo Mattress Protector  - Custom' Rs 2,099 ↑ Rs 2,199"
-  },
-  {
-    "date": "2026-12-26",
-    "brand": "tsc",
-    "type": "offer",
-    "text": "headline offer now 45% off"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Meadow Non Storage Bed' Rs 44,545 ↑ Rs 51,869"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Cove Queen Non Storage Bed' Rs 51,817 ↑ Rs 70,979"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Tarro Printed Recliner' Rs 44,181 ↑ Rs 66,429"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Tarro Leatherette Recliner' Rs 42,999 ↑ Rs 65,519"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "kurlon",
-    "type": "price",
-    "text": "'Meadow Storage Bed' Rs 56,363 ↑ Rs 74,619"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Mattress' Rs 13,990 ↓ Rs 13,490"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho Mattress - Custom' Rs 15,890 ↓ Rs 15,390"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho SnowTec Cooling Technology' Rs 16,990 ↓ Rs 16,490"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Smart Ortho SnowTec Cooling Technology-Custom' Rs 17,990 ↓ Rs 17,490"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Vienna Recliner Sofa' Rs 103,999 ↓ Rs 99,999"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Seattle Recliner Sofa' Rs 121,999 ↓ Rs 117,999"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Brooklyn Recliner Sofa' Rs 116,999 ↓ Rs 110,999"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Toronto Recliner Sofa' Rs 94,999 ↓ Rs 90,999"
-  },
-  {
-    "date": "2026-12-25",
-    "brand": "tsc",
-    "type": "price",
-    "text": "'Valencia Recliner Sofa' Rs 99,999 ↓ Rs 95,999"
-  },
-  {
-    "date": "2026-12-24",
-    "brand": "duroflex",
-    "type": "ux",
-    "text": "removed homepage 'emi' signal"
-  },
-  {
-    "date": "2026-12-23",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - '200 TC Percale Pillow Cases – Cuddle' at Rs 439"
-  },
-  {
-    "date": "2026-12-23",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - '300 TC Sateen Pillow Cases – Cuddle' at Rs 639"
-  },
-  {
-    "date": "2026-12-23",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Satin Pillow Cases – Cuddle' at Rs 689"
-  },
-  {
-    "date": "2026-12-23",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'Jersey Pillow Cases – Cuddle' at Rs 399"
-  },
-  {
-    "date": "2026-12-23",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'New Ortho Coir Mattress' at Rs 15,301"
-  },
-  {
-    "date": "2026-12-23",
-    "brand": "duroflex",
-    "type": "offer",
-    "text": "headline offer now 3% off"
-  },
-  {
-    "date": "2026-12-22",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Cove Queen Non Storage Bed' at Rs 51,817"
-  },
-  {
-    "date": "2026-12-22",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Tarro Printed Recliner' at Rs 44,181"
-  },
-  {
-    "date": "2026-12-22",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Tarro Leatherette Recliner' at Rs 42,999"
-  },
-  {
-    "date": "2026-12-22",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Meadow Storage Bed' at Rs 56,363"
-  },
-  {
-    "date": "2026-12-21",
-    "brand": "kurlon",
-    "type": "new-product",
-    "text": "new SKU live - 'Meadow Non Storage Bed' at Rs 44,545"
-  },
-  {
-    "date": "2026-12-20",
-    "brand": "sleepycat",
-    "type": "new-product",
-    "text": "new SKU live - 'T-Shirt' at Rs 499"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'SoftTouch Memory Foam Pillow' Rs 999 ↓ Rs 899"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour SoftTouch Memory Foam Pillow' Rs 1,099 ↓ Rs 989"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'100% Cotton Sateen Fitted Sheet Set' Rs 1,599 ↓ Rs 1,439"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Ultima Memory Foam Mattress' Rs 13,299 ↓ Rs 12,599"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Ultima Natural Latex Mattress' Rs 18,399 ↓ Rs 17,399"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Memory Foam Mattress Topper' Rs 3,595 ↓ Rs 3,229"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Cloud Mattress' Rs 16,199 ↓ Rs 15,299"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Microfiber Mattress Topper' Rs 4,449 ↓ Rs 3,999"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Mattress Protector' Rs 679 ↓ Rs 609"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Cuddle Pillow' Rs 1,799 ↓ Rs 1,619"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Marshmallow Pillow' Rs 1,699 ↓ Rs 1,529"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Cloud Pillow' Rs 999 ↓ Rs 899"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Natural Latex Pillow' Rs 2,330 ↓ Rs 2,089"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour Natural Latex Pillow' Rs 2,399 ↓ Rs 2,159"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'CoolTEC Memory Foam Pillow' Rs 2,299 ↓ Rs 2,069"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Contour CoolTEC Memory Foam Pillow' Rs 1,999 ↓ Rs 1,799"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Travel Neck Pillow' Rs 999 ↓ Rs 899"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Dog Bed Orthopedic' Rs 2,099 ↓ Rs 1,889"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'100% Cotton Percale Fitted Sheet Set' Rs 1,121 ↓ Rs 999"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'300 TC Sateen Duvet Cover' Rs 2,399 ↓ Rs 2,159"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Jersey Duvet Cover' Rs 1,899 ↓ Rs 1,709"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Luxe Comforter' Rs 3,549 ↓ Rs 3,189"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Weighted Blanket' Rs 4,899 ↓ Rs 4,409"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'All Season Reversible Comforter' Rs 1,699 ↓ Rs 1,529"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Muslin Throw' Rs 2,899 ↓ Rs 2,609"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Knitted Throw' Rs 2,699 ↓ Rs 2,429"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Knitted Jersey Fitted Sheet Set' Rs 1,249 ↓ Rs 1,119"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Memory Foam Slim Pillow' Rs 999 ↓ Rs 899"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'200 TC Percale Pillow Cases' Rs 494 ↓ Rs 479"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Winter Luxe Comforter' Rs 3,939 ↓ Rs 3,539"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Summer Comforter' Rs 1,599 ↓ Rs 1,439"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'300 TC Sateen Pillow Cases' Rs 809 ↓ Rs 719"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Satin Pillow Cases' Rs 799 ↓ Rs 639"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Jersey Pillow Cases' Rs 499 ↓ Rs 449"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Enso Recliner' Rs 30,359 ↓ Rs 28,799"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Seika Recliner' Rs 21,999 ↓ Rs 20,899"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'2 Inch Memory Foam Mattress Topper' Rs 4,799 ↓ Rs 4,319"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Tri Fold Mattress' Rs 5,399 ↓ Rs 4,859"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Wedge Pillow' Rs 1,999 ↓ Rs 1,599"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Lumbar Seat Cushion' Rs 899 ↓ Rs 719"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Slim Back Cushion' Rs 1,399 ↓ Rs 1,119"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Neck pillow' Rs 1,399 ↓ Rs 1,119"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Seat Cushion' Rs 1,899 ↓ Rs 1,519"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Pro Back Cushion' Rs 1,499 ↓ Rs 1,199"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Slim Seat Cushion' Rs 1,499 ↓ Rs 1,199"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'The Latex Ortho' Rs 7,699 ↓ Rs 7,299"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Car Neck Pillow' Rs 899 ↓ Rs 719"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Natural Latex Mattress Topper' Rs 7,224 ↓ Rs 6,499"
-  },
-  {
-    "date": "2026-12-19",
-    "brand": "sleepycat",
-    "type": "price",
-    "text": "'Original Mattress' Rs 6,549 ↓ Rs 5,999"
   }
 ]
